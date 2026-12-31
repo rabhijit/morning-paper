@@ -1,0 +1,755 @@
+{
+  "date": "2026-12-31",
+  "mode": "daily",
+  "generated_at": "2026-12-31T01:58:17.066068-05:00",
+  "models": {
+    "stage1": "gemini-3.5-flash",
+    "stage2": "gemini-3.8-flash"
+  },
+  "editor_note": "Today's edition leads on federal actions restricting Chinese vehicle imports and prediction markets on conflict, U.S. airstrikes in Cuba alongside a brief Ukrainian holiday truce, and widespread storm disruptions across California.",
+  "stats": {
+    "raw_articles_scanned": 369,
+    "stage1_clusters": 42,
+    "published_stories": 20,
+    "read_minutes": 8
+  },
+  "sections": [
+    {
+      "key": "us_national",
+      "title": "US National",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "Trump Signs Legislation Prohibiting Chinese Vehicle Imports Through 2042",
+          "summary": "President Donald Trump signed legislation on Wednesday banning Chinese automobiles from the United States market through at least 2042. The statutory measure follows sustained bipartisan warnings from federal lawmakers regarding national security vulnerabilities and economic risks to domestic manufacturing jobs. The enactment establishes a long-term commercial barrier against Chinese vehicle supply chains entering American transportation infrastructure.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CNBC Top News",
+              "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+              "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+            }
+          ]
+        },
+        {
+          "headline": "U.S. Conducts Airstrikes on Havana Shipyard and Drone Facility",
+          "summary": "President Donald Trump formally notified Congress of targeted U.S. airstrikes against a naval shipyard in Havana, Cuba, characterizing the action as limited, measured, and planned to safeguard American interests. In a letter delivered to Capitol Hill, Trump stated the strikes targeted Cuba's primary installation for the development and storage of attack drones. The military strike drew global condemnation, including from Pope Leo and United Nations leadership, while administration officials confirmed ongoing daily diplomatic contacts with Cuban representatives.",
+          "significance_score": 9,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "CBS News US",
+              "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+              "url": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+              "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+            }
+          ]
+        },
+        {
+          "headline": "California Atmospheric River Prompts First Rose Parade Postponement in 137 Years",
+          "summary": "A massive atmospheric river storm delivering record rainfall, snow, and flooding forced the Pasadena Tournament of Roses to postpone the New Year's Day Rose Parade for the first time in its 137-year history. Portions of the Bay Area registered nearly an inch and a half of rain in under an hour, while hurricane-force gusts and blizzard conditions closed mountain transit corridors. Organizers are targeting Saturday, January 2, to reschedule the procession as meteorologists warn some Southern California communities could receive up to 16 inches of precipitation through the weekend.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+              "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+            },
+            {
+              "source": "CBS News US",
+              "title": "Historic rain, treacherous snow hammers the West",
+              "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
+            }
+          ]
+        },
+        {
+          "headline": "Snap Reaches Multi-State Child Safety Settlement of Up to $500 Million",
+          "summary": "Snap Inc. agreed to pay between $350 million and $500 million to settle multi-state civil claims alleging that Snapchat deployed addictive design features harmful to underage users. Under the terms agreed with 38 state attorneys general, the platform will implement mandatory daily screen-time caps for teenagers, blur unprompted nudity for minors, and modify recommendation systems. The settlement marks one of the most substantial regulatory agreements over algorithmic social media controls to date.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+              "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+              "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+            }
+          ]
+        },
+        {
+          "headline": "Federal Judge Denies Tech Platforms' Challenge to California Youth Social Media Law",
+          "summary": "A federal judge has rejected a preliminary injunction request brought by Google, Meta, and TikTok seeking to halt California's youth digital safety statute. The state law places legal limits on algorithmic design choices intended to reduce risks of online addiction for minors under the age of 16. The ruling permits California regulators to begin enforcing the child protection requirements while broader constitutional litigation continues.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNBC Top News",
+              "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+              "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "Russia and Ukraine Observe Holiday Ceasefire Following 700-Soldier Prisoner Exchange",
+          "summary": "A temporary New Year's ceasefire took effect between Russia and Ukraine on Wednesday night following a U.S.-brokered prisoner exchange that returned 350 captured soldiers to each side. The truce, scheduled to remain in place through the evening of January 1, marks the second of three planned holiday pauses in fighting. The agreed suspension of combat began despite intense Russian drone and missile barrages across Ukraine in the hours immediately preceding the deadline.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "New year ceasefire between Russia and Ukraine appears to hold",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+            },
+            {
+              "source": "CBS News US",
+              "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+              "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
+            }
+          ]
+        },
+        {
+          "headline": "Australian Retailer Woolworths Discloses $647 Million Cyberattack Deficit",
+          "summary": "Australian supermarket operator Woolworths informed the Australian Securities Exchange that two December cyberattacks cost the corporation approximately 1 billion Australian dollars ($647 million USD) in lost revenue. The losses occurred between December 8 and December 30 after hackers infiltrated corporate networks, forcing the company to temporarily deactivate online ordering services. The incident marks one of the costliest digital security disruptions reported by a commercial retailer in the Asia-Pacific region.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian World",
+              "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+              "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+            }
+          ]
+        },
+        {
+          "headline": "Tens of Thousands of Nomadic Arabs Flee Niger Ahead of Junta Expulsion Deadline",
+          "summary": "Tens of thousands of Mahamid Arab nomads have fled Niger ahead of a December 31 expulsion deadline enforced by the country's military government. The mass departures follow an April decree by Interior Minister General Mohamed Toumba ordering their removal over allegations of logistical support for armed groups near the Lake Chad basin. Human rights organizations warned that the forced expulsions violate international conventions and risk rendering large pastoralist communities stateless.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "The Guardian World",
+              "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+              "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+            }
+          ]
+        },
+        {
+          "headline": "UN Peacekeeping Mandate in Southern Lebanon Reaches Formal Expiration",
+          "summary": "The United Nations Interim Force in Lebanon (UNIFIL) concluded its long-standing operational mandate along the southern Lebanese border. While UN Secretary-General António Guterres commended the mission's service, peacekeepers are slated to conduct a phased withdrawal scheduled to finish entirely by the end of 2027. The formal expiration ends an era of direct multinational border monitoring amid persistent security friction in the region.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+              "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "title": "Singapore",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Singapore Authorizes 19 Percent Primary School Bus Fuel Surcharge",
+          "summary": "Singapore will implement a temporary school bus fuel surcharge starting January 2027, covering approximately 50 primary schools nationwide. Under the adjustment framework, bus operators holding existing service contracts will be permitted to levy a 19 percent fuel surcharge through March 2027 to address fluctuations in retail diesel prices. The measure establishes a standardized formula to preserve transit route viability while moderating commercial pressure on transport vendors.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools",
+              "url": "https://www.channelnewsasia.com/singapore/school-bus-fares-fuel-surcharge-primary-schools-6744356"
+            }
+          ]
+        },
+        {
+          "headline": "Regulators Disclose Banking Flaw and Public E-Service Data Breaches",
+          "summary": "The Monetary Authority of Singapore and the Cyber Security Agency of Singapore revealed that an authentication weakness in Maybank Singapore was compromised to execute unauthorized financial transactions. Authorities reported that security reviews of other major banks showed no similar vulnerabilities, though several separate breaches were confirmed across other public and community systems. Disclosures indicated unauthorized access compromised personal data of 2,100 individuals at Action for AIDS, more than 200 users of Singapore Police Force online services, and an internal network at Thomson Medical.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boston",
+      "title": "Boston & MetroWest",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Massachusetts Lawmakers Approve Public Records Revisions and Campaign Finance Rules",
+          "summary": "Beacon Hill lawmakers passed legislation restructuring ballot campaign finance regulations and updating state public records statutes in the final days of their two-year session. The transparency measure advanced amid significant debate, as legislators voted to maintain long-standing exemptions from public records mandates for the legislature, judiciary, and governor's office. The legislation, which also includes provisions expanding animal anti-cruelty enforcement, has been sent to Governor Maura Healey for executive review.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CommonWealth Beacon",
+              "title": "Controversial transparency vote puts pressure on Healey as lawmakers carve through to-do list",
+              "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+              "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them"
+            },
+            {
+              "source": "WBUR News",
+              "title": "In a flurry of activity, Beacon Hill lawmakers send Healey a public records rewrite and more",
+              "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records"
+            }
+          ]
+        },
+        {
+          "headline": "Fisheries Regulators Authorize Limited Return of Northern Shrimp Harvest",
+          "summary": "Regional fishery regulators have approved a targeted research program allowing Northern Maine shrimp to be landed and sold in New England markets in limited quantities this winter. The commercial shrimp industry had been completely shuttered since 2014 following a severe collapse in biomass and adverse ocean temperature trends. The approved program allows restricted commercial sampling to evaluate population recovery while offering regional distributors their first legal catches in over a decade.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "WBUR News",
+              "title": "New England shrimp, long missing from supermarkets, will return in short supply next year",
+              "url": "https://www.wbur.org/news/2026/12/30/new-england-shrimp-catch-research-warming-ocean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "title": "San Diego",
+      "max_stories": 2,
+      "stories": [
+        {
+          "headline": "Emergency Crews Mobilize as San Diego River Flood Watch Takes Effect",
+          "summary": "San Diego city and county agencies mobilized emergency teams as forecasters issued a formal flood watch covering Mission Valley and the San Diego River from Friday morning through Saturday. Municipal crews cleared drainage passages and prepared response units for flash flooding, mudslides, and road inundations expected from an incoming atmospheric river storm. Officials cautioned residents and transit operators in low-lying corridors to prepare for hazardous travel and potential power disruptions.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "KPBS News",
+              "title": "How San Diego is preparing for the New Year's storm",
+              "url": "https://www.kpbs.org/news/environment/2026/12/30/how-san-diego-is-preparing-for-the-new-years-storm"
+            },
+            {
+              "source": "Times of San Diego",
+              "title": "Mission Valley on alert: Flood watch issued for New Year’s Day",
+              "url": "https://timesofsandiego.com/weather/2026/12/30/san-diego-flood-watch-mission-valley-new-years-day/"
+            }
+          ]
+        },
+        {
+          "headline": "San Diego Immigration Court Tracks Record Surge in Voluntary Departures",
+          "summary": "Federal immigration data indicates the San Diego Immigration Court issued 318 voluntary departure orders through November 2026, putting the jurisdiction on pace to break its annual record of 341 set in 2019. The figures reflect a rising volume of migrants choosing to abandon pending asylum proceedings and return voluntarily to their countries of origin rather than remain in detention or prolonged hearings. The regional trend illustrates shifting legal outcomes within one of the nation's busiest border court districts.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Times of San Diego",
+              "title": "More and more migrants are opting to leave the country rather than wait for asylum",
+              "url": "https://timesofsandiego.com/immigration/2026/12/30/migrants-voluntary-departure-asylum/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech_ai",
+      "title": "Tech & AI",
+      "max_stories": 4,
+      "stories": [
+        {
+          "headline": "FBI Probes Exfiltration of Proprietary Code for Google Gemini 4 AI",
+          "summary": "The Federal Bureau of Investigation has opened an inquiry into a cyberattack on Google that compromised employee credentials and enabled hackers to exfiltrate code tied to Gemini 4 AI models. Alphabet disclosed the Christmas Eve and Christmas Day intrusion as a material event in filings with the Securities and Exchange Commission, confirming that code was accessed from a testing environment. Federal investigators and internal engineers are evaluating the exact scope of the breach, including whether underlying model weights or sensitive training software were extracted.",
+          "significance_score": 9,
+          "sources": [
+            {
+              "source": "CNBC Top News",
+              "title": "Google says the Gemini hack was material. It hasn’t said why",
+              "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+            },
+            {
+              "source": "NPR National",
+              "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+            },
+            {
+              "source": "The Verge",
+              "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+            }
+          ]
+        },
+        {
+          "headline": "Federal Legislation Restricts Prediction Market Contracts on Armed Conflict",
+          "summary": "President Donald Trump has enacted legislation granting the Commodity Futures Trading Commission explicit statutory power to block registered prediction markets from offering contracts linked to war, violence, and death. The new statutory framework directly impacts platforms such as Kalshi and Polymarket, which have faced intense regulatory scrutiny over speculative wagers on foreign military engagements. The ban establishes firm boundaries restricting financial derivative platforms from monetizing armed conflict outcomes.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "The Verge",
+              "title": "Trump signs ban on prediction market gambling involving war and death",
+              "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "title": "Sports — Football & Cricket",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Manchester United Defeat Sunderland 2-0 to Secure Successive League Wins",
+          "summary": "Manchester United secured back-to-back Premier League victories for the first time since May with a 2-0 victory against Sunderland at Old Trafford. Marcus Rashford opened the scoring with the club's fastest league goal of the campaign before United consolidated control under manager Mauricio Pochettino. The victory moved Manchester United to 15th place in the table as Pochettino noted the squad's developing tactical discipline while confirming the result would not alter winter transfer plans.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "The Guardian Football",
+              "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+              "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland"
+            },
+            {
+              "source": "BBC Sport Football",
+              "title": "Man Utd beat Sunderland to earn consecutive wins",
+              "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "headline": "Arsenal Overcome Early Deficit to Defeat Fulham 2-1 and Extend League Lead",
+          "summary": "Premier League leaders Arsenal came from behind to defeat Fulham 2-1 at Craven Cottage, moving six points clear at the top of the standings. Christos Tzolis scored the winning goal after Arsenal equalized, condemning Fulham to their fourth straight league defeat. The comeback win guarantees Arsenal an expanded cushion at the summit as the Premier League enters the second half of the season.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "The Guardian Football",
+              "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+              "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report"
+            },
+            {
+              "source": "BBC Sport Football",
+              "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "headline": "Rain Halts Day Five to Force Draw in Australia-New Zealand Boxing Day Test",
+          "summary": "Rain halted play shortly after tea on day five of the Boxing Day Test at the Melbourne Cricket Ground, denying New Zealand a finish in their pursuit of 201 runs and ending the match in a draw. New Zealand required 201 in 45 overs after fast bowler Nathan Smith took six Australian wickets in the second innings to trigger a collapse. The weather abandonment maintains New Zealand's 1-0 series advantage heading into the final Test of the tour in Sydney.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC Sport Cricket",
+              "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "ESPNcricinfo News",
+              "title": "Rain denies thrilling finish to MCG Test after Nathan Smith takes six",
+              "url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_log": [
+    {
+      "section": "US National",
+      "candidate": "Export Controls Modernization Act to block AI chip exports to China",
+      "concrete_event": "The Export Controls Modernization Act is slated to take effect Friday to bar shipments of advanced artificial intelligence chips to China and other adversaries.",
+      "score": 7,
+      "reason": "Exceeds section cap of 5 stories and pending formal enactment on Friday."
+    },
+    {
+      "section": "US National",
+      "candidate": "New Mexico report finds failures in past Jeffrey Epstein investigations",
+      "concrete_event": "New Mexico state lawmakers released an investigative study finding institutional oversights hindered previous law enforcement inquiries into Jeffrey Epstein's ranch.",
+      "score": 5,
+      "reason": "Historical investigative review without new indictments or binding regulatory action."
+    },
+    {
+      "section": "US National",
+      "candidate": "Ocmulgee Mounds established as Georgia's first national park",
+      "concrete_event": "The Ocmulgee Mounds site in Macon was designated as Georgia's first official national park.",
+      "score": 6,
+      "reason": "Park designation falls below the 7/10 national significance threshold."
+    },
+    {
+      "section": "World",
+      "candidate": "Cuban President Diaz-Canel rejects U.S. demands following Havana strikes",
+      "concrete_event": "NONE",
+      "score": 5,
+      "reason": "Diplomatic statements and rhetoric following U.S. strikes without new physical or binding legal action."
+    },
+    {
+      "section": "World",
+      "candidate": "Greek government bars ministers from testifying in spyware trial",
+      "concrete_event": "The Greek government issued an official directive barring cabinet ministers from giving evidence at a trial investigating the Predator spyware scandal.",
+      "score": 6,
+      "reason": "Domestic trial procedural directive falling below the 7/10 World significance threshold."
+    },
+    {
+      "section": "World",
+      "candidate": "China nears completion of military runway on Antelope Reef",
+      "concrete_event": "Satellite imagery revealed China is constructing a two-mile runway on Antelope Reef in the South China Sea scheduled for completion in 2027.",
+      "score": 6,
+      "reason": "Ongoing infrastructure construction lacking a completed operational milestone."
+    },
+    {
+      "section": "World",
+      "candidate": "Al Jazeera journalist killed in drone attack in Sudan",
+      "concrete_event": "An Al Jazeera cameraman was killed in a drone strike on a hotel in Gedaref, Sudan.",
+      "score": 6,
+      "reason": "Single conflict casualty falling below the broadsheet threshold for the World section."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "HSA investigates unlabelled steroid in imported toddler cream",
+      "concrete_event": "The Health Sciences Authority initiated an investigation into local distributors of an imported skin cream after laboratory testing identified potent undeclared steroids.",
+      "score": 6,
+      "reason": "Routine product safety advisory falling below the 7/10 national policy threshold."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Jeffrey Siow assigned key role for Singapore Budget 2027",
+      "concrete_event": "NONE",
+      "score": 5,
+      "reason": "Internal ministerial staffing preparation without substantive fiscal or legislative actions."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Healthcare IT infrastructure remains secure despite cyber threats",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Official statement confirming system resilience without a concrete policy or structural event."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Massachusetts insurers and advocates dispute primary care funding bill",
+      "concrete_event": "NONE",
+      "score": 5,
+      "reason": "Lobbying debate over proposed draft language without enacted legislation."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "New England Aquarium rescues over 200 stranded sea turtles",
+      "concrete_event": "The New England Aquarium took custody of more than 200 cold-stunned sea turtles recovered along Cape Cod Bay beaches.",
+      "score": 5,
+      "reason": "Annual seasonal wildlife rescue without regional infrastructure, legal, or policy consequences."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Pre-trial rulings made in Lindsay Clancy Plymouth court hearing",
+      "concrete_event": "A Plymouth Superior Court judge ruled on pre-trial motions, refusing a prosecution request to sequester the jury in the retrial of Lindsay Clancy.",
+      "score": 5,
+      "reason": "Routine pre-trial procedural ruling in an individual criminal case."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "San Diego ADU developer Infill Innovations files for bankruptcy",
+      "concrete_event": "Infill Innovations, a San Diego developer specializing in high-density accessory dwelling units, filed for bankruptcy with $22 million in liabilities.",
+      "score": 6,
+      "reason": "Individual corporate insolvency falling below the regional economic threshold."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "Chicano activist Luis Natividad dies at 84",
+      "concrete_event": "Chicano civil rights advocate and former National City Vice Mayor Luis Natividad passed away at age 84.",
+      "score": 5,
+      "reason": "Local obituary falling below the 7/10 bar for civic and legal actions."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Snap Inc. agrees to 90-minute daily teen limit in child safety settlement",
+      "concrete_event": "Snapchat agreed to institute a 90-minute daily limit for teenage users as part of a $350 million multi-state settlement.",
+      "score": 7,
+      "reason": "Subsumed by comprehensive multi-state settlement coverage published in US National."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "IBM ends U.S. visa sponsorship for consulting division",
+      "concrete_event": "IBM ended U.S. visa and green card sponsorships for the majority of positions within its commercial consulting division.",
+      "score": 6,
+      "reason": "Corporate human resources policy change affecting internal staff below sector-wide impact threshold."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Meta AI head Alexandr Wang apologizes for leaked comments",
+      "concrete_event": "NONE",
+      "score": 3,
+      "reason": "Executive apology regarding past controversial speech without corporate or technological action."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Ladybird web browser releases alpha build for Windows",
+      "concrete_event": "The open-source browser project Ladybird released its first experimental alpha build for Windows operating systems.",
+      "score": 6,
+      "reason": "Early-stage alpha release from an independent open-source project below the 7/10 bar."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Liverpool overcome 2-0 deficit to beat Aston Villa 5-2",
+      "concrete_event": "Liverpool scored five consecutive goals against 10-man Aston Villa to earn a 5-2 away victory following a red card to Tyrone Mings.",
+      "score": 7,
+      "reason": "Exceeds section cap of 3 stories; prioritized mandatory Manchester United tracking, title leader Arsenal, and the Boxing Day Test."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "South Africa women win T20I series decider against India",
+      "concrete_event": "South Africa's women's cricket team defeated India in a bilateral T20I decider after successfully chasing 135 runs.",
+      "score": 6,
+      "reason": "Bilateral women's T20I series match falls below marquee Test match and Premier League tracking priorities."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Kane Williamson awarded knighthood in New Year Honours",
+      "concrete_event": "Former New Zealand cricket captain Kane Williamson was named to receive a knighthood in the New Year Honours list.",
+      "score": 6,
+      "reason": "Ceremonial honor falls below completed match results in core tracking sports."
+    }
+  ],
+  "weather": [
+    {
+      "key": "boston",
+      "name": "Boston",
+      "subtitle": "MetroWest · MA",
+      "day_label": "Today",
+      "date": "2026-12-31",
+      "unit": "°F",
+      "high": 39,
+      "low": 30,
+      "icon": "cloud",
+      "summary": "Mostly cloudy and dry today, high near 39°F and low of 30°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 30,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "8a",
+          "temp": 30,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "10a",
+          "temp": 33,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "12p",
+          "temp": 37,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "2p",
+          "temp": 39,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "4p",
+          "temp": 36,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "6p",
+          "temp": 32,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        },
+        {
+          "label": "8p",
+          "temp": 32,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "name": "San Diego",
+      "subtitle": "California",
+      "day_label": "Thu",
+      "date": "2026-12-31",
+      "unit": "°F",
+      "high": 66,
+      "low": 56,
+      "icon": "rain",
+      "summary": "Mostly cloudy and dry on Thursday, high near 66°F and low of 56°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 56,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 20
+        },
+        {
+          "label": "8a",
+          "temp": 58,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 13
+        },
+        {
+          "label": "10a",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 11
+        },
+        {
+          "label": "12p",
+          "temp": 64,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 15
+        },
+        {
+          "label": "2p",
+          "temp": 66,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 17
+        },
+        {
+          "label": "4p",
+          "temp": 62,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 25
+        },
+        {
+          "label": "6p",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 20
+        },
+        {
+          "label": "8p",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 14
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "name": "Singapore",
+      "subtitle": "SGT",
+      "day_label": "Today",
+      "date": "2026-12-31",
+      "unit": "°C",
+      "high": 30,
+      "low": 24,
+      "icon": "storm",
+      "summary": "Thunderstorms possible this afternoon, high near 30°C and low of 24°C.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 24,
+          "icon": "fog",
+          "condition": "Foggy",
+          "precip_prob": 58
+        },
+        {
+          "label": "8a",
+          "temp": 24,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 39
+        },
+        {
+          "label": "10a",
+          "temp": 25,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 41
+        },
+        {
+          "label": "12p",
+          "temp": 28,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 64
+        },
+        {
+          "label": "2p",
+          "temp": 26,
+          "icon": "storm",
+          "condition": "Thunderstorms",
+          "precip_prob": 98
+        },
+        {
+          "label": "4p",
+          "temp": 27,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 100
+        },
+        {
+          "label": "6p",
+          "temp": 26,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 97
+        },
+        {
+          "label": "8p",
+          "temp": 25,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 84
+        }
+      ]
+    }
+  ]
+}
