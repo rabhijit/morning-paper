@@ -1,17 +1,17 @@
 {
   "date": "2026-12-31",
   "mode": "daily",
-  "generated_at": "2026-12-31T11:54:03.673640-05:00",
+  "generated_at": "2026-12-31T12:39:47.918420-05:00",
   "models": {
     "stage1": "gemini-3.5-flash",
     "stage2": "gemini-3.8-flash"
   },
-  "editor_note": "Today's edition covers federal bans on Chinese car imports and new copper tariffs, an extensive Russia-Ukraine prisoner exchange, and widespread winter storm disruptions in California.",
+  "editor_note": "Today's edition covers significant US regulatory and military actions, major geopolitical prisoner exchanges, regional storm disruptions, and key results across European football and international cricket.",
   "stats": {
-    "raw_articles_scanned": 350,
+    "raw_articles_scanned": 352,
     "stage1_clusters": 43,
     "published_stories": 20,
-    "read_minutes": 8
+    "read_minutes": 7
   },
   "sections": [
     {
@@ -20,9 +20,26 @@
       "max_stories": 5,
       "stories": [
         {
-          "headline": "President Trump Signs Legislation Banning Chinese Automobiles in US Through 2042",
-          "summary": "President Donald Trump signed legislation on Wednesday prohibiting the sale of Chinese-made automobiles in the United States until at least 2042. The statutory measure was framed as an initiative to protect domestic manufacturing jobs and address national security concerns surrounding vehicle technologies. Lawmakers and domestic automotive manufacturers had supported the restrictions, effectively closing the American market to Chinese vehicle makers for the next sixteen years.",
+          "headline": "US Conducts Airstrikes on Havana Naval Shipyard",
+          "summary": "President Donald Trump formally notified Congress of US military airstrikes targeting a naval shipyard in Havana, Cuba, characterizing the action as limited and planned in defense of national security interests. The notification followed reports that CIA intelligence assessments found Cuban drones were not capable of reaching the US mainland. In the wake of the strikes, American Airlines resumed flights across Cuban airspace while keeping flights directly into Cuba suspended through January 2.",
           "significance_score": 9,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "American Airlines resumes flights over most of Cuban airspace",
+              "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+              "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+            }
+          ]
+        },
+        {
+          "headline": "Legislation Enacted Banning Chinese Automobile Imports Through 2042",
+          "summary": "President Donald Trump signed legislation prohibiting the importation of Chinese-manufactured vehicles into the United States through at least 2042. Lawmakers advanced the measure citing risks to national security and domestic automotive employment. The law represents one of the most expansive statutory trade interventions directed at the US motor industry in decades.",
+          "significance_score": 8,
           "sources": [
             {
               "source": "BBC US & Canada",
@@ -33,46 +50,14 @@
               "source": "CNBC Top News",
               "title": "Trump signs legislation to ban Chinese cars through at least 2042",
               "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
-            },
-            {
-              "source": "The Guardian World",
-              "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-              "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
             }
           ]
         },
         {
-          "headline": "White House Formally Notifies Congress Following Military Strikes on Havana Shipyard",
-          "summary": "President Donald Trump submitted formal notification to Congress concerning recent United States military airstrikes against a naval shipyard and reported drone warehouse in Havana, Cuba. The administration characterized the action as a limited, defensive measure to neutralize suspected aerial threats and protect national security interests. Cuban President Miguel Díaz-Canel condemned the strikes, while international diplomats and intelligence officials reviewed assessments regarding the operational capability of the targeted facilities.",
-          "significance_score": 9,
-          "sources": [
-            {
-              "source": "PBS NewsHour Headlines",
-              "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-              "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
-            },
-            {
-              "source": "The Guardian World",
-              "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-              "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-            },
-            {
-              "source": "CBS News US",
-              "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-              "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/"
-            }
-          ]
-        },
-        {
-          "headline": "United States Imposes 15% Tariff on Refined Copper Imports",
-          "summary": "The Trump administration announced a 15% tariff on all imported refined copper, with the trade duty scheduled to take effect on January 1. Under the policy framework, the tariff will remain in place before rising to 30% in 2028. Global copper futures rallied sharply following the announcement amid manufacturer concerns regarding supply availability and downstream production costs.",
+          "headline": "United States Imposes 15 Percent Tariff on Refined Copper Imports",
+          "summary": "The Trump administration enacted a 15 percent import tariff on refined copper starting January 1, with the duty scheduled to increase to 30 percent in 2028. Copper futures rallied sharply following the formal policy announcement. The measure forms part of broader federal tariff policies aimed at critical metal supply chains.",
           "significance_score": 8,
           "sources": [
-            {
-              "source": "CNA Business",
-              "title": "Trump hits refined copper imports with 15% tariff",
-              "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571"
-            },
             {
               "source": "CNBC Top News",
               "title": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -81,9 +66,21 @@
           ]
         },
         {
-          "headline": "Severe Atmospheric River Storm Prompts Flooding and Postpones Rose Parade in California",
-          "summary": "A massive winter storm delivered historic rainfall, blizzard mountain conditions, and damaging winds across California, leaving more than 25,000 customers without electricity. The intense storm forced organizers to postpone the annual New Year's Day Rose Parade in Pasadena, marking an unprecedented delay for the event. Flash flood watches and high-wind warnings remain in effect across both Northern and Southern California as weather systems continue into the weekend.",
-          "significance_score": 8,
+          "headline": "Executive Order Halts Financial Transfers from United States to Somalia",
+          "summary": "President Donald Trump issued an executive order prohibiting money transfers originating from the United States to Somalia. The directive implements restrictions signaled earlier in the week, directly shutting down formal remittance flows between the two nations. Financial institutions handling cross-border payments must halt transfers to comply with the order.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "Trump bans U.S. money transfers to Somalia with executive order",
+              "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+            }
+          ]
+        },
+        {
+          "headline": "Severe California Storms Force Postponement of Annual Rose Parade",
+          "summary": "A powerful atmospheric river brought record-setting rain, mountain snow, and high winds across California, leaving more than 25,000 utility customers without electricity. In Southern California, the Tournament of Roses delayed the annual New Year's Day Rose Parade in Pasadena due to hazardous weather conditions. Meteorologists issued flash flood warnings statewide as additional rainfall systems moved onshore.",
+          "significance_score": 7,
           "sources": [
             {
               "source": "BBC US & Canada",
@@ -97,20 +94,8 @@
             },
             {
               "source": "CBS News US",
-              "title": "Californians brace for severe flooding heading into the new year",
-              "url": "https://www.cbsnews.com/video/californians-brace-for-severe-flooding-heading-into-the-new-year/"
-            }
-          ]
-        },
-        {
-          "headline": "Federal Judge Denies Injunction Against California Youth Social Media Statute",
-          "summary": "A federal judge rejected a joint preliminary injunction request from Google, Meta, and TikTok seeking to halt California's child safety legislation. The challenged law requires technology platforms to implement structural safeguards against digital addiction for users under the age of 16. The ruling permits the state's regulatory requirements to proceed while broader legal challenges by the social media companies continue.",
-          "significance_score": 7,
-          "sources": [
-            {
-              "source": "CNBC Top News",
-              "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-              "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html"
+              "title": "Historic rain, treacherous snow hammers the West",
+              "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
             }
           ]
         }
@@ -122,8 +107,8 @@
       "max_stories": 5,
       "stories": [
         {
-          "headline": "Russia and Ukraine Complete Exchange of 700 Prisoners During Holiday Ceasefire",
-          "summary": "Russian and Ukrainian authorities completed a major bilateral exchange of 700 prisoners of war over a two-day period, releasing 350 servicemen from each side. The release coincided with the start of a 48-hour New Year truce along front-line sectors, following a similar pause during the Christmas holiday. While both governments reported isolated drone activity and truce violations, the exchange marks the final confirmed swap of servicemen between the two countries for 2026.",
+          "headline": "Russia and Ukraine Exchange 700 Prisoners of War During Holiday Truce",
+          "summary": "Russia and Ukraine completed a major exchange of 700 prisoners of war over two days, with each nation releasing 350 service members under a US-brokered arrangement. The exchange coincided with a 48-hour New Year ceasefire, though Ukrainian officials reported localized drone strikes in Kharkiv during the pause. The swap is the final scheduled exchange of 2026, with an additional holiday truce planned for Orthodox Christmas in January.",
           "significance_score": 8,
           "sources": [
             {
@@ -132,16 +117,16 @@
               "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
             },
             {
-              "source": "NPR World",
-              "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+              "source": "BBC World",
+              "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "headline": "Avalanche Buries Himalayan Village in Kashmir, Leaving at Least 31 Dead",
-          "summary": "A massive avalanche struck a remote community in the Gurez Valley of Indian-administered Kashmir, burying homes under snow and leaving dozens dead and missing. Indian officials confirmed that at least 31 bodies have been recovered, with estimates from regional ministers placing the death toll as high as 65. The disaster occurred during the heaviest regional snowfall recorded in decades, which has blocked mountain roads and complicated emergency rescue efforts.",
-          "significance_score": 7,
+          "headline": "Avalanche Buries Himalayan Village in Kashmir, Killing at Least 65",
+          "summary": "At least 65 people were killed after a massive avalanche buried a remote village in Kashmir's Gurez Valley following heavy regional snowfall. Indian government officials confirmed the death toll as emergency rescue personnel continued operations under severe weather conditions. The disaster marks one of the deadliest Himalayan snow slides in recent years.",
+          "significance_score": 8,
           "sources": [
             {
               "source": "BBC World",
@@ -161,31 +146,26 @@
           ]
         },
         {
-          "headline": "Woolworths Reports $647 Million Revenue Loss Following Network Breach",
-          "summary": "Australian grocery retailer Woolworths announced that a major cyberattack has cost the company approximately $647 million in lost sales. The breach occurred in early December when unauthorized actors compromised corporate systems, gaining access to the records of roughly 14 million account holders. The retailer had temporarily closed down online ordering portals during the remediation process and is currently restoring digital infrastructure.",
-          "significance_score": 7,
-          "sources": [
-            {
-              "source": "BBC World",
-              "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "source": "CNA Business",
-              "title": "Australia's Woolworths loses US$647 million in sales to cyberattacks, recovery underway",
-              "url": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896"
-            }
-          ]
-        },
-        {
-          "headline": "Tens of Thousands of Nomadic Arabs Flee Niger Ahead of Junta Deadline",
-          "summary": "Tens of thousands of Mahamid Arab nomads have fled Niger ahead of a December 31 expulsion deadline imposed by the governing military junta. Interior Minister General Mohamed Toumba ordered the expulsions earlier this year, citing allegations that certain nomadic communities were assisting insurgent factions around Lake Chad. Human rights groups warned that the forced displacement risks rendering thousands of regional nomads stateless as families cross international borders.",
+          "headline": "Nomadic Population Flees Niger Ahead of Junta Expulsion Deadline",
+          "summary": "Tens of thousands of Mahamid Arab nomads fled Niger ahead of a December 31 departure deadline imposed by the country's governing military junta. The expulsion order was issued following allegations by the interior ministry that members of the community were assisting armed groups active in the Lake Chad region. Human rights organizations raised alarms that the mass displacement could leave significant numbers of the pastoralist minority stateless.",
           "significance_score": 7,
           "sources": [
             {
               "source": "The Guardian World",
               "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
               "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+            }
+          ]
+        },
+        {
+          "headline": "Former Panama President Ricardo Martinelli Sentenced to 10 Years in Prison",
+          "summary": "A court sentenced former Panamanian President Ricardo Martinelli to 10 years in prison following his conviction on money laundering charges. Judicial findings determined Martinelli accepted illicit payments from Brazilian construction conglomerate Odebrecht during his presidential term from 2009 to 2014. The ruling concludes a multi-year judicial proceeding against the former head of state.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+              "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
             }
           ]
         }
@@ -197,8 +177,8 @@
       "max_stories": 3,
       "stories": [
         {
-          "headline": "Cross-Border Johor Bahru-Singapore RTS Link Completes Operational Systems Testing",
-          "summary": "The Johor Bahru-Singapore Rapid Transit System (RTS) Link has officially completed integrated systems testing and operational trial runs. Cross-border transit authorities confirmed that the rail service will now enter the formal regulatory licensing phase to secure commercial clearance. The milestone keeps the major bilateral transport link on schedule to begin passenger revenue service between Singapore and Malaysia in February 2027.",
+          "headline": "Johor Bahru-Singapore RTS Link Completes Testing Ahead of 2027 Opening",
+          "summary": "The Johor Bahru-Singapore Rapid Transit System (RTS) Link has completed integrated systems testing and operational trial runs. Cross-border transit authorities announced the project will now transition into the regulatory licensing phase before beginning passenger operations planned for February 2027. Once operational, the rail shuttle is designed to alleviate vehicular congestion across the Johor-Singapore Causeway.",
           "significance_score": 8,
           "sources": [
             {
@@ -209,8 +189,8 @@
           ]
         },
         {
-          "headline": "Singapore Deploys National Cyber Resources Following Spate of System Intrusions",
-          "summary": "Prime Minister Lawrence Wong announced that Singapore is mobilizing all available security resources to counter a steep rise in cyber intrusions, noting that December saw more incidents than the previous four months combined. The deployment follows recent unauthorized system access confirmed at Thomson Medical, non-profit group Action for AIDS, and two administrative e-services operated by the Singapore Police Force. While core hospital operations and critical state databases remained functional, authorities warned public and private institutions to harden network defenses.",
+          "headline": "Singapore Mobilizes Resources Against Escalating Cyber Attacks",
+          "summary": "Prime Minister Lawrence Wong announced that Singapore recorded more cyber incidents in December than in the preceding four months combined, prompting state authorities to mobilize defensive resources. The disclosure follows breaches at Action for AIDS, Thomson Medical, and two Singapore Police Force e-service platforms, which accessed personal data of over 200 people. Health Minister Ong Ye Kung confirmed that core public healthcare IT networks remain unaffected as security protocols are reinforced.",
           "significance_score": 7,
           "sources": [
             {
@@ -228,31 +208,26 @@
       "max_stories": 3,
       "stories": [
         {
-          "headline": "Massachusetts Lawmakers Pass Public Records Overhaul and Send Bill to Governor Healey",
-          "summary": "In the closing hours of the two-year legislative session, the Massachusetts General Court approved a major rewrite of state public records statutes and campaign finance regulations. The bill, which passed amid high-profile debates over state government transparency, establishes updated disclosure mandates and modifies rules governing political campaign funding. The compromise measure now heads to Governor Maura Healey for executive review and signature.",
+          "headline": "Massachusetts Public Defenders Begin Unionization as Ballot Measure Takes Effect",
+          "summary": "State public defenders at the Committee for Public Counsel Services entered formal discussions with labor unions as Massachusetts Ballot Question 2 took effect on December 31. The voter-approved law grants public defenders the legal right to organize and collectively bargain with the Commonwealth. Union certification proceedings are expected to begin immediately under the new statutory framework.",
           "significance_score": 7,
           "sources": [
             {
-              "source": "CommonWealth Beacon",
-              "title": "Controversial transparency vote puts pressure on Healey as lawmakers carve through to-do list",
-              "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/"
-            },
-            {
               "source": "WBUR News",
-              "title": "In a flurry of activity, Beacon Hill lawmakers send Healey a public records rewrite and more",
-              "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records"
+              "title": "Unionization efforts for Mass. public defenders underway as ballot measure becomes law",
+              "url": "https://www.wbur.org/news/2026/12/31/ballot-question-2-public-defenders-union-law-enacted"
             }
           ]
         },
         {
-          "headline": "Regulators Authorize Limited Return of Northern Shrimp to New England Markets",
-          "summary": "Regional fishery regulators approved a commercial research initiative that will allow Northern shrimp to be caught and sold in New England supermarkets for the first time in over a decade. Commercial harvesting of Maine shrimp had been entirely prohibited under an industry moratorium established in 2014 due to collapsing stocks and warming coastal waters. The approved program establishes a limited, closely monitored quota allowing select seafood dealers to supply local markets later this winter.",
+          "headline": "Massachusetts Reaches Child Safety Settlement with Snapchat",
+          "summary": "Massachusetts Attorney General Andrea Campbell announced a legal settlement with Snapchat resolving state claims regarding addictive platform features and adolescent wellbeing. Under the agreement, Snapchat will pay millions of dollars to the Commonwealth and deploy product safety changes, including mandatory 90-minute daily usage caps and in-chat safety warnings for minors. The pact aligns Massachusetts with broader multi-state enforcement actions against social media platforms.",
           "significance_score": 7,
           "sources": [
             {
               "source": "WBUR News",
-              "title": "New England shrimp, long missing from supermarkets, will return in short supply next year",
-              "url": "https://www.wbur.org/news/2026/12/30/new-england-shrimp-catch-research-warming-ocean"
+              "title": "Snapchat and Massachusetts reach settlement for new safety features on app, including 90-minute time limit",
+              "url": "https://www.wbur.org/news/2026/12/30/snapchat-massachusetts-settlement-safety-features"
             }
           ]
         }
@@ -264,8 +239,8 @@
       "max_stories": 2,
       "stories": [
         {
-          "headline": "National Weather Service Issues Flood Watch for San Diego County and Mission Valley",
-          "summary": "The National Weather Service issued a comprehensive flood watch for San Diego County that will remain active from Friday morning through early Saturday. Meteorologists forecast widespread heavy precipitation alongside coastal gale gusts and hazardous surf conditions, warning of potential flash flooding along the San Diego River corridor. Municipal and county emergency management crews have positioned storm response teams to clear drainage channels and manage roadway closures in low-lying sectors like Mission Valley.",
+          "headline": "Flood Watch Issued Across San Diego County Ahead of Winter Storm",
+          "summary": "The National Weather Service issued a regional flood watch for San Diego County, warning of heavy precipitation, gusty winds, and hazardous surf conditions extending through Saturday. Emergency management teams across the city and county staged equipment and response crews, with specific advisories issued for flood-prone corridors along the San Diego River and Mission Valley. Forecasters warned motorists to prepare for localized roadway inundation heading into the New Year holiday.",
           "significance_score": 7,
           "sources": [
             {
@@ -275,7 +250,7 @@
             },
             {
               "source": "Times of San Diego",
-              "title": "Mission Valley on alert: Flood watch issued for New Year’s Day",
+              "title": "Mission Valley on alert: Flood watch issued for New Year’s",
               "url": "https://timesofsandiego.com/weather/2026/12/30/san-diego-flood-watch-mission-valley-new-years-day/"
             }
           ]
@@ -288,20 +263,10 @@
       "max_stories": 4,
       "stories": [
         {
-          "headline": "FBI Investigates Cyber Theft of Google Gemini 4 Model Source Code",
-          "summary": "Federal law enforcement agencies, led by the FBI, have opened an investigation into a network compromise at Google that allowed hackers to exfiltrate proprietary source code from two Gemini 4 artificial intelligence models. Parent company Alphabet disclosed the incident to the Securities and Exchange Commission as a material event, confirming that attackers gained access using compromised employee credentials over the Christmas holiday. Cybersecurity analysts warned that unauthorized possession of the core model code could allow external parties to bypass built-in safety guardrails.",
+          "headline": "FBI Investigates Cyber Breach and Theft of Google Gemini AI Model Code",
+          "summary": "Federal investigators and the FBI have initiated an inquiry into a major cyberattack against Google that resulted in the exfiltration of source code from two Gemini 4 artificial intelligence models. The intrusion, which occurred over the Christmas holiday, reportedly compromised internal developer systems. Google confirmed it is cooperating with federal law enforcement to determine the full scope of proprietary code accessed by the attackers.",
           "significance_score": 8,
           "sources": [
-            {
-              "source": "CNBC Top News",
-              "title": "Google says the Gemini hack was material. It hasn’t said why",
-              "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
-            },
-            {
-              "source": "NPR National",
-              "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-              "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-            },
             {
               "source": "The Verge",
               "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -310,31 +275,31 @@
           ]
         },
         {
-          "headline": "Snap Inc. Agrees to $350 Million Multistate Child Safety Settlement and Teen Time Limits",
-          "summary": "Snapchat parent company Snap Inc. reached an agreement to pay $350 million to settle allegations brought by 39 state attorneys general concerning child digital safety and addictive algorithmic design. Under the terms of the consent agreement, the social media platform will introduce a mandatory 90-minute daily usage limit for teenage users, nighttime feed restrictions, and stricter algorithmic parental controls. The settlement resolves multi-year state investigations into mental health risks associated with adolescent social media engagement.",
+          "headline": "Federal Law Prohibits Prediction Market Contracts on War and Casualties",
+          "summary": "President Donald Trump signed legislation prohibiting prediction market platforms regulated by the Commodity Futures Trading Commission from listing contracts related to armed conflict, warfare, and loss of life. The statute restricts commercial offerings by platforms such as Kalshi and Polymarket, expanding statutory authorities to curb wagers deemed contrary to the public interest. The restrictions impose immediate compliance mandates on registered exchanges.",
           "significance_score": 8,
-          "sources": [
-            {
-              "source": "PBS NewsHour Headlines",
-              "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-              "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
-            },
-            {
-              "source": "The Verge",
-              "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-              "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
-            }
-          ]
-        },
-        {
-          "headline": "New Federal Law Restricts Prediction Markets From Listing War and Casualty Contracts",
-          "summary": "President Donald Trump signed legislation that expands Commodity Futures Trading Commission (CFTC) authority to prohibit prediction platforms from hosting contracts linked to armed conflict, violence, or loss of life. The statute directly impacts CFTC-regulated trading platforms such as Kalshi and Polymarket, which have faced regulatory scrutiny over event contracts referencing real-world hostilities. Proponents of the measure argued that public interest standards required statutory safeguards to prevent commercial speculation on geopolitical violence.",
-          "significance_score": 7,
           "sources": [
             {
               "source": "The Verge",
               "title": "Trump signs ban on prediction market gambling involving war and death",
               "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+            }
+          ]
+        },
+        {
+          "headline": "Snapchat Imposes 90-Minute Daily Limits on Teens in $350 Million Multi-State Settlement",
+          "summary": "Snap Inc. agreed to pay $350 million across 39 US states and territories to settle widespread regulatory claims alleging that its application incorporated addictive mechanisms harmful to minors. As part of the binding agreement, Snapchat must implement a mandatory 90-minute daily screen-time limit for adolescent users, introduce nighttime restrictions, and modify its algorithmic feed mechanics. The agreement represents the latest significant financial and operational penalty levied against major social networks.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC Technology",
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Verge",
+              "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+              "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
             }
           ]
         }
@@ -346,8 +311,8 @@
       "max_stories": 3,
       "stories": [
         {
-          "headline": "Manchester United Secures 2-0 Victory Over Sunderland at Old Trafford",
-          "summary": "Manchester United earned a 2-0 win against Sunderland at Old Trafford, marking the club's first consecutive Premier League victories since May. Marcus Rashford opened the scoring in the early minutes with his second goal in as many games, helping Mauricio Pochettino's side control the tempo across ninety minutes. The three points elevated Manchester United to 15th place in the league table as the squad prepares for the second half of the domestic campaign.",
+          "headline": "Manchester United Defeat Sunderland 2-0 to Secure Consecutive League Wins",
+          "summary": "Manchester United earned a 2-0 victory against Sunderland at Old Trafford, marking the club's first consecutive Premier League victories since May. Marcus Rashford opened the scoring in the opening minutes with his second goal in as many games, before the squad closed out the win to climb to 15th place in the table. Head coach Mauricio Pochettino stated following the match that the result would not alter the club's upcoming transfer strategy.",
           "significance_score": 8,
           "sources": [
             {
@@ -363,8 +328,8 @@
           ]
         },
         {
-          "headline": "South Africa Defeats India to Clinch Women's T20I Series Decider",
-          "summary": "South Africa secured a series-clinching victory in the final women's T20I match against India after restricting the hosts to 134 runs. Chasing the modest target, South Africa overcame early bowling pressure through a decisive 96-run partnership between Laura Wolvaardt and Suné Luus. The partnership sealed the match and concluded the multi-format international bilateral tour with a trophy victory for the visiting side.",
+          "headline": "South Africa Defeat India in T20I Series Decider",
+          "summary": "South Africa secured a series-clinching victory over India in the final fixture of their women's T20I series. South Africa's bowling attack held India to a total of 134 runs in the first innings. Captain Laura Wolvaardt and Suné Luus subsequently combined for a 96-run partnership to guide South Africa to the target and claim the bilateral trophy.",
           "significance_score": 8,
           "sources": [
             {
@@ -375,8 +340,8 @@
           ]
         },
         {
-          "headline": "Arsenal Edges Fulham 2-1 to Extend Premier League Advantage to Six Points",
-          "summary": "Arsenal mounted a second-half comeback to defeat Fulham 2-1 at Craven Cottage, pulling six points clear at the summit of the Premier League. Fulham had seized an early advantage before late finishing, sealed by an effort from Christos Tzolis, reversed the deficit and condemned the hosts to their fourth straight league defeat. The victory preserves Arsenal's buffer over their title rivals heading into the new calendar year.",
+          "headline": "Arsenal Edge Fulham 2-1 to Maintain Six-Point Premier League Lead",
+          "summary": "Arsenal rallied from an early deficit to defeat Fulham 2-1 at Craven Cottage, preserving a six-point cushion at the summit of the Premier League table. The result handed Fulham a fourth consecutive league defeat while extending the league leaders' margin heading into the new year. Arsenal's second-half resurgence ensured they remain clear at the top of the standings after 19 fixtures.",
           "significance_score": 7,
           "sources": [
             {
@@ -397,164 +362,164 @@
   "editorial_log": [
     {
       "section": "US National",
-      "candidate": "Executive order halts money transfers to Somalia",
-      "concrete_event": "President Donald Trump issued an executive order prohibiting all financial remittances from the United States to Somalia.",
-      "score": 6,
-      "reason": "Bilateral remittance restriction falls below the threshold of national economic and statutory actions."
+      "candidate": "Russia and Ukraine complete 700-person prisoner swap during holiday truce",
+      "concrete_event": "Russia and Ukraine exchanged 700 prisoners of war during a temporary holiday ceasefire.",
+      "score": 8,
+      "reason": "International conflict event evaluated and published under the World section."
     },
     {
       "section": "US National",
-      "candidate": "Federal judge stays perpetual single-stock futures approvals",
-      "concrete_event": "A New York federal judge issued a stay on regulatory approvals for single-stock perpetual futures offered by Kalshi, Coinbase Derivatives, and Bitnomial.",
-      "score": 6,
-      "reason": "Procedural stay on specialized financial derivatives products pending litigation."
-    },
-    {
-      "section": "US National",
-      "candidate": "New Mexico legislative report details Epstein ranch oversight lapses",
-      "concrete_event": "A New Mexico state legislative commission published findings detailing law enforcement failures and registry loopholes regarding Jeffrey Epstein's Zorro Ranch.",
-      "score": 5,
-      "reason": "State legislative findings without immediate statutory reforms or newly initiated legal proceedings."
-    },
-    {
-      "section": "US National",
-      "candidate": "Georgia's Ocmulgee Mounds designated National Park",
-      "concrete_event": "President Donald Trump signed legislation redesignating the Ocmulgee Mounds site in central Georgia as the state's first National Park.",
-      "score": 6,
-      "reason": "Federal land redesignation below the threshold of major national policy shifts."
-    },
-    {
-      "section": "World",
-      "candidate": "Al Jazeera journalist killed in Sudan strike",
-      "concrete_event": "Al Jazeera camera operator Eltayib Hassan was killed during a drone strike on a hotel in Gedaref, Sudan.",
-      "score": 5,
-      "reason": "Single casualty event within ongoing war, below the threshold of major strategic shifts."
-    },
-    {
-      "section": "World",
-      "candidate": "Turkey anticipates F-35 return after S-400 removal",
-      "concrete_event": "NONE",
-      "score": 4,
-      "reason": "Diplomatic statements expressing expectations without formal bilateral defense agreements or statutory changes."
-    },
-    {
-      "section": "Singapore",
-      "candidate": "Ministry of Education authorizes school bus fuel surcharge",
-      "concrete_event": "The Ministry of Education established a mechanism allowing operators serving 50 primary schools to levy up to a 19% fuel surcharge starting in January.",
-      "score": 5,
-      "reason": "Narrow school transportation tariff adjustment with limited general economic impact."
-    },
-    {
-      "section": "Singapore",
-      "candidate": "Health Sciences Authority probes steroid-tainted topical cream",
-      "concrete_event": "The Health Sciences Authority opened an investigation after a retail infant herbal cream was discovered to contain undeclared potent steroids.",
-      "score": 4,
-      "reason": "Isolated consumer product safety investigation without systemic public health changes."
-    },
-    {
-      "section": "Singapore",
-      "candidate": "Workers' Party adds Ong Lue Ping to executive committee",
-      "concrete_event": "The Workers' Party appointed former parliamentary candidate Dr. Ong Lue Ping to its Central Executive Committee effective January 1.",
-      "score": 4,
-      "reason": "Internal political party personnel change without immediate legislative or electoral effects."
-    },
-    {
-      "section": "Boston & MetroWest",
-      "candidate": "Worcester drops municipal grocery store plan",
-      "concrete_event": "The City of Worcester officially ruled out developing city-owned grocery stores following two supermarket closures, focusing on recruiting private grocers.",
-      "score": 5,
-      "reason": "Local municipal retail planning decision with limited regional impact."
-    },
-    {
-      "section": "Boston & MetroWest",
-      "candidate": "Massachusetts Lottery digital game sales exceed one-third of receipts",
-      "concrete_event": "NONE",
-      "score": 4,
-      "reason": "Routine commercial revenue milestone for state lottery products without legal or operational shifts."
-    },
-    {
-      "section": "Boston & MetroWest",
-      "candidate": "Two-alarm fire damages Harvard Medical School lab roof",
-      "concrete_event": "Boston fire crews extinguished a two-alarm fire on the roof of Harvard Medical School's reproductive biology building in the Longwood Medical Area.",
-      "score": 4,
-      "reason": "Routine local emergency service blotter without widespread casualties or civic disruption."
-    },
-    {
-      "section": "Boston & MetroWest",
-      "candidate": "Nor'easter winds displace arctic seabirds to Massachusetts coast",
-      "concrete_event": "High winds from a coastal Nor'easter drove hundreds of dovekie seabirds ashore into local wildlife rehabilitation clinics.",
-      "score": 3,
-      "reason": "Localized environmental curiosity lacking broader regional governance or infrastructure impact."
-    },
-    {
-      "section": "San Diego",
-      "candidate": "San Diego housing developer Infill Innovations enters Chapter 11",
-      "concrete_event": "Accessory dwelling unit builder Infill Innovations filed for Chapter 11 bankruptcy protection listing $22 million in outstanding debts.",
-      "score": 5,
-      "reason": "Single private developer insolvency below the threshold of regional economic significance."
-    },
-    {
-      "section": "San Diego",
-      "candidate": "San Diego Immigration Court tracks voluntary departure figures",
-      "concrete_event": "NONE",
-      "score": 5,
-      "reason": "Routine annual statistical tabulation without statutory, procedural, or policy changes."
-    },
-    {
-      "section": "San Diego",
-      "candidate": "San Diego civic activist Luis Natividad dies at 84",
-      "concrete_event": "Longtime Chicano civil rights advocate and former National City Vice Mayor Luis Natividad died at the age of 84.",
-      "score": 5,
-      "reason": "Local community obituary without immediate policy, legal, or regional governance impact."
-    },
-    {
-      "section": "San Diego",
-      "candidate": "Airport transit grant faces expiration deadline",
-      "concrete_event": "NONE",
-      "score": 4,
-      "reason": "Speculative commentary and planning delay regarding airport transit funding without a definitive funding loss."
-    },
-    {
-      "section": "Tech & AI",
-      "candidate": "4chan amends terms to prohibit non-consensual images and AI deepfakes",
-      "concrete_event": "Web forum 4chan updated Global Rule 5 to ban sexually explicit content featuring identifiable real persons and computer-generated deepfakes.",
-      "score": 5,
-      "reason": "Internal terms-of-service adjustment on an unindexed web board below the broadsheet threshold."
-    },
-    {
-      "section": "Tech & AI",
-      "candidate": "Researchers report ChatGPT Desktop data transmission bug",
-      "concrete_event": "NONE",
-      "score": 6,
-      "reason": "Single technical blog post alleging privacy toggle bypass without confirmed vendor disclosure or patch event."
-    },
-    {
-      "section": "Sports — Football & Cricket",
-      "candidate": "Liverpool overcomes deficit to beat Aston Villa 5-2",
-      "concrete_event": "Liverpool rallied from a 2-0 deficit to defeat ten-man Aston Villa 5-2 following a first-half red card issued to Tyrone Mings.",
+      "candidate": "Snap reaches $350 million multi-state child safety settlement",
+      "concrete_event": "Snap Inc. agreed to a $350 million multi-state settlement committing to mandatory daily time limits for adolescent users.",
       "score": 7,
-      "reason": "Exceeds section cap of 3 stories; priority given to mandatory club tracking and international series deciders."
+      "reason": "Covered under Tech & AI to maintain the five-story section cap."
     },
     {
-      "section": "Sports — Football & Cricket",
-      "candidate": "Real Madrid signs Manchester United youth striker Gabriel",
-      "concrete_event": "Real Madrid completed an agreement to sign Manchester United forward JJ Gabriel on a three-year contract.",
-      "score": 6,
-      "reason": "Exceeds section cap of 3 stories; active match results take precedence."
-    },
-    {
-      "section": "Sports — Football & Cricket",
-      "candidate": "Five nations clinch direct qualification for 2028 Olympic cricket",
-      "concrete_event": "India, Australia, South Africa, Great Britain, and the United States confirmed direct entry into the men's cricket tournament at the 2028 Los Angeles Games.",
-      "score": 6,
-      "reason": "Exceeds section cap of 3 stories; completed decisive matches prioritized."
-    },
-    {
-      "section": "Sports — Football & Cricket",
-      "candidate": "Former New Zealand captain Williamson receives knighthood",
-      "concrete_event": "Former New Zealand cricket captain Kane Williamson was appointed a Knight Companion in the national honors list.",
+      "section": "US National",
+      "candidate": "New Mexico state report finds failures in past Epstein investigations",
+      "concrete_event": "A New Mexico legislative commission published a report assessing past law enforcement inaction regarding Jeffrey Epstein's ranch.",
       "score": 5,
-      "reason": "Ceremonial state honor rather than a competitive sporting outcome."
+      "reason": "Historical review report without new regulatory or legal enforcement action."
+    },
+    {
+      "section": "US National",
+      "candidate": "Ocmulgee Mounds established as Georgia's first National Park",
+      "concrete_event": "Federal legislation was enacted redesignating Ocmulgee Mounds as a National Park.",
+      "score": 6,
+      "reason": "Falls below the national significance threshold of 7/10."
+    },
+    {
+      "section": "World",
+      "candidate": "Turkey tour bus crash kills 23 and injures 25",
+      "concrete_event": "A bus plunged down a slope in Turkey, killing 23 passengers.",
+      "score": 6,
+      "reason": "Isolated vehicular accident below the international significance threshold."
+    },
+    {
+      "section": "World",
+      "candidate": "Al Jazeera cameraman killed in Sudan hotel drone strike",
+      "concrete_event": "A drone strike on a hotel in Gedaref, Sudan, killed an Al Jazeera cameraman.",
+      "score": 6,
+      "reason": "Single casualty event falling below the general World threshold."
+    },
+    {
+      "section": "World",
+      "candidate": "Woolworths discloses $647 million sales loss from cyberattack",
+      "concrete_event": "Woolworths disclosed a $647 million loss in sales resulting from an early December cyberattack.",
+      "score": 6,
+      "reason": "Corporate financial disclosure falling below the 7/10 bar for World news."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Singapore introduces school bus fuel surcharge mechanism",
+      "concrete_event": "A regulatory mechanism was launched allowing school bus operators to apply up to a 19 percent fuel surcharge.",
+      "score": 6,
+      "reason": "Minor administrative fee adjustment falling below the 7/10 threshold."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "HSA investigates baby cream found containing potent steroid",
+      "concrete_event": "The Health Sciences Authority initiated an investigation into an undeclared steroid in a pediatric cream.",
+      "score": 5,
+      "reason": "Routine product warning and regulatory inquiry below the editorial bar."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Two-alarm fire breaks out on Harvard Medical School roof",
+      "concrete_event": "Firefighters extinguished a two-alarm roof fire at a Harvard Medical School laboratory in Boston.",
+      "score": 4,
+      "reason": "Local commercial fire without broad regional policy or civic consequences."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Fatal four-alarm house fire in Jamaica Plain",
+      "concrete_event": "A residential fire in Jamaica Plain resulted in one civilian fatality.",
+      "score": 4,
+      "reason": "Routine local emergency blotter news excluded by the Constitution."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Massachusetts new EV sales decline in 2026 while used EV sales rise",
+      "concrete_event": "State vehicle registration data showed sales of new electric vehicles fell in 2026 while used sales expanded.",
+      "score": 5,
+      "reason": "Routine economic trend report lacking concrete policy or regulatory change."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "San Diego ADU developer Infill Innovations files for bankruptcy",
+      "concrete_event": "Housing developer Infill Innovations filed for bankruptcy listing $22 million in debt.",
+      "score": 5,
+      "reason": "Single business bankruptcy falling below the high San Diego threshold."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "Sinkhole forces closure of La Jolla Coast Walk Trail section",
+      "concrete_event": "Municipal authorities closed the eastern end of the Coast Walk Trail following a sinkhole and retaining wall failure.",
+      "score": 4,
+      "reason": "Hyper-local park infrastructure issue without broader municipal impact."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "San Diego Immigration Court sets high pace for voluntary departures",
+      "concrete_event": "San Diego Immigration Court issued 318 voluntary departure decisions through November.",
+      "score": 5,
+      "reason": "Statistical migration court data lacking immediate policy or infrastructure change."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "ChatGPT Desktop found sending local code despite privacy settings",
+      "concrete_event": "Security researchers identified that the ChatGPT Desktop client transmitted local source files while privacy toggles were enabled.",
+      "score": 6,
+      "reason": "Informal security disclosure lacking vendor patch or regulatory action."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Meta AI chief Alexandr Wang apologizes for leaked comments",
+      "concrete_event": "NONE",
+      "score": 2,
+      "reason": "Verbal apology regarding past speech; no corporate, technical, or legal change."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "4chan updates rules to prohibit explicit deepfakes and real nudity",
+      "concrete_event": "4chan revised Global Rule 5 to ban real sexually explicit nudity and synthetic AI deepfakes.",
+      "score": 6,
+      "reason": "Platform policy revision falling below the 7/10 significance standard."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Liverpool defeat Aston Villa 5-2 after Tyrone Mings sending off",
+      "concrete_event": "Liverpool defeated Aston Villa 5-2 in the Premier League following a red card issued to Tyrone Mings.",
+      "score": 7,
+      "reason": "Excluded due to the three-story sports section cap, prioritizing mandatory tracked teams and international series deciders."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Chelsea defeat Ipswich Town 4-0",
+      "concrete_event": "Chelsea defeated bottom-place Ipswich Town 4-0 in league play.",
+      "score": 6,
+      "reason": "Routine league match falling below priority coverage."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Adelaide Strikers defeat Melbourne Stars in Big Bash League",
+      "concrete_event": "Adelaide Strikers defeated Melbourne Stars in the Big Bash League.",
+      "score": 4,
+      "reason": "Domestic T20 league matches outside the IPL are excluded by the Constitution."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Kane Williamson to receive New Zealand knighthood",
+      "concrete_event": "Kane Williamson was named to receive a New Zealand knighthood.",
+      "score": 5,
+      "reason": "Civic honor announcement lacking live match result or sporting competition change."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Max Dowman signs first professional contract with Arsenal",
+      "concrete_event": "Arsenal signed youth player Max Dowman to his first professional contract.",
+      "score": 5,
+      "reason": "Routine youth contract signing below marquee sports threshold."
     }
   ],
   "weather": [
@@ -659,42 +624,42 @@
           "temp": 63,
           "icon": "cloud",
           "condition": "Overcast",
-          "precip_prob": 18
+          "precip_prob": 20
         },
         {
           "label": "12p",
           "temp": 64,
           "icon": "cloud",
           "condition": "Overcast",
-          "precip_prob": 17
+          "precip_prob": 15
         },
         {
           "label": "2p",
           "temp": 66,
           "icon": "partly_cloudy",
           "condition": "Partly cloudy",
-          "precip_prob": 16
+          "precip_prob": 17
         },
         {
           "label": "4p",
           "temp": 65,
           "icon": "cloud",
           "condition": "Overcast",
-          "precip_prob": 24
+          "precip_prob": 25
         },
         {
           "label": "6p",
           "temp": 64,
           "icon": "rain",
           "condition": "Drizzle",
-          "precip_prob": 32
+          "precip_prob": 38
         },
         {
           "label": "8p",
           "temp": 63,
           "icon": "cloud",
           "condition": "Overcast",
-          "precip_prob": 30
+          "precip_prob": 29
         }
       ]
     },
