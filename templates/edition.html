@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Morning Paper — {{ edition.date | display_date }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ asset_prefix }}/style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Edition controls">
+      <div class="topbar-left">
+        <a href="{{ home_href }}" class="nav-link">Latest Edition</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="{{ archive_href }}" class="nav-link">Archive</a>
+      </div>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle reading theme">
+        Dark mode
+      </button>
+    </nav>
+
+    <header class="masthead">
+      <p class="edition-kicker">
+        {% if edition.mode == 'sunday' %}
+          Sunday Week in Review
+        {% else %}
+          Daily Broadsheet
+        {% endif %}
+      </p>
+      <h1 class="paper-title">The Morning Paper</h1>
+      <div class="masthead-meta">
+        <span>{{ edition.date | display_date }}</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>~{{ edition.stats.read_minutes }} min read</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>{{ edition.stats.published_stories }} {{ 'story' if edition.stats.published_stories == 1 else 'stories' }}</span>
+      </div>
+      {% if edition.editor_note %}
+      <p class="editor-note">{{ edition.editor_note }}</p>
+      {% endif %}
+    </header>
+
+    <nav class="section-index" aria-label="Sections">
+      {% if edition.mode == 'sunday' and edition.big_threads %}
+        <a href="#big-threads" class="index-pill">
+          Big Threads <span class="pill-count">{{ edition.big_threads | length }}</span>
+        </a>
+      {% endif %}
+      {% for sec in edition.sections %}
+        <a href="#section-{{ sec.key }}" class="index-pill {% if not sec.stories %}is-quiet{% endif %}">
+          {{ sec.title }} <span class="pill-count">{{ sec.stories | length }}</span>
+        </a>
+      {% endfor %}
+      {% if edition.mode == 'sunday' and edition.looking_ahead %}
+        <a href="#looking-ahead" class="index-pill">
+          Looking Ahead <span class="pill-count">{{ edition.looking_ahead | length }}</span>
+        </a>
+      {% endif %}
+    </nav>
+
+    <main>
+      {% if edition.mode == 'sunday' and edition.big_threads %}
+      <section id="big-threads" class="beat-section">
+        <div class="beat-header">
+          <h2 class="beat-title">The Week's Big Threads</h2>
+        </div>
+        {% for thread in edition.big_threads %}
+        <article class="story">
+          <p class="story-kicker">{{ thread.beat }}</p>
+          <h3 class="story-headline">{{ thread.headline }}</h3>
+          <p class="story-summary">{{ thread.summary }}</p>
+          {% if thread.sources %}
+          <p class="story-sources">
+            <span class="sources-label">Sources:</span>
+            {% for src in thread.sources %}
+              <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.source }} ↗</a>{% if not loop.last %}<span class="dot"> · </span>{% endif %}
+            {% endfor %}
+          </p>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </section>
+      {% endif %}
+
+      {% for sec in edition.sections %}
+      <section id="section-{{ sec.key }}" class="beat-section">
+        <div class="beat-header">
+          <h2 class="beat-title">{{ sec.title }}</h2>
+        </div>
+
+        {% if sec.stories %}
+          {% for story in sec.stories %}
+          <article class="story">
+            <h3 class="story-headline">{{ story.headline }}</h3>
+            <p class="story-summary">{{ story.summary }}</p>
+            {% if story.sources %}
+            <p class="story-sources">
+              <span class="sources-label">Read more:</span>
+              {% for src in story.sources %}
+                <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.source }} ↗</a>{% if not loop.last %}<span class="dot"> · </span>{% endif %}
+              {% endfor %}
+            </p>
+            {% endif %}
+          </article>
+          {% endfor %}
+        {% else %}
+          <p class="quiet-day">Quiet day — nothing major crossed the bar.</p>
+        {% endif %}
+      </section>
+      {% endfor %}
+
+      {% if edition.mode == 'sunday' and edition.looking_ahead %}
+      <section id="looking-ahead" class="beat-section">
+        <div class="beat-header">
+          <h2 class="beat-title">Looking Ahead</h2>
+        </div>
+        <ul class="ahead-list">
+          {% for item in edition.looking_ahead %}
+          <li class="ahead-item">
+            <div class="ahead-meta">
+              <span class="ahead-date">{{ item.date_label }}</span>
+              <span class="dot" aria-hidden="true">·</span>
+              <span class="ahead-beat">{{ item.beat }}</span>
+            </div>
+            <p class="ahead-event"><strong>{{ item.event }}</strong> — {{ item.why_to_watch }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </main>
+
+    <footer class="edition-end">
+      <div class="end-ornament" aria-hidden="true">◆</div>
+      <p class="end-title">End of {{ "This Week's" if edition.mode == 'sunday' else "Today's" }} Edition</p>
+      <p class="end-subtitle">You're all caught up. Close this tab and enjoy your morning.</p>
+
+      {% if edition.editorial_log %}
+      <details class="desk-log">
+        <summary>Editorial Desk Log ({{ edition.stats.raw_articles_scanned }} scanned → {{ edition.stats.stage1_clusters }} clustered → {{ edition.stats.published_stories }} published)</summary>
+        <p class="desk-log-note">
+          Candidates evaluated in Stage 2 and left on the cutting-room floor. If anything published above felt too noisy, copy its headline into the REJECT list in <code>constitution.md</code>.
+        </p>
+        <ul class="desk-log-list">
+          {% for item in edition.editorial_log %}
+          <li>
+            <span class="log-sec">{{ item.section }}</span>
+            <span class="log-score">{{ item.score }}/10</span>
+            <strong>{{ item.candidate }}</strong>
+            <div class="log-detail">
+              Event: {{ item.concrete_event }} · Reason: {{ item.reason }}
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endif %}
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('mp-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = saved || (prefersDark ? 'dark' : 'light');
+
+      function apply(theme) {
+        root.setAttribute('data-theme', theme);
+        btn.textContent = theme === 'dark' ? 'Paper mode' : 'Dark mode';
+      }
+
+      apply(initial);
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('mp-theme', next);
+        apply(next);
+      });
+    })();
+  </script>
+</body>
+</html>

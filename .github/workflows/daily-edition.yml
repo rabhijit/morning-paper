@@ -1,0 +1,58 @@
+name: Publish Morning Paper
+
+on:
+  schedule:
+    # Mon-Sat at 6:00 AM EDT (10:00 UTC) / 5:00 AM EST
+    - cron: "0 10 * * 1-6"
+    # Sunday Week in Review at 7:00 AM EDT (11:00 UTC) / 6:00 AM EST
+    - cron: "0 11 * * 0"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Edition mode (auto, daily, or sunday)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - daily
+          - sunday
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate and render edition
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          STAGE1_MODEL: ${{ vars.STAGE1_MODEL || 'gemini-3.5-flash-lite' }}
+          STAGE2_MODEL: ${{ vars.STAGE2_MODEL || 'gemini-3.8-flash' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'auto' }}"
+          python -m src.main --mode "$MODE"
+
+      - name: Commit and push updated edition
+        run: |
+          git config user.name "Morning Paper Bot"
+          git config user.email "morning-paper-bot@users.noreply.github.com"
+          git add docs/
+          if git diff --staged --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Publish Morning Paper edition ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

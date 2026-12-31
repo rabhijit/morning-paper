@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Archive — The Morning Paper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ asset_prefix }}/style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Edition controls">
+      <div class="topbar-left">
+        <a href="{{ home_href }}" class="nav-link">← Latest Edition</a>
+      </div>
+      <button id="theme-toggle" class="theme-btn" type="button">Dark mode</button>
+    </nav>
+
+    <header class="masthead">
+      <p class="edition-kicker">Back Issues</p>
+      <h1 class="paper-title">The Morning Paper</h1>
+    </header>
+
+    <main>
+      <ul class="archive-list">
+        {% for ed in editions %}
+        <li class="archive-item">
+          <a href="editions/{{ ed.date }}.html" class="archive-link">
+            <div class="archive-row">
+              <span class="archive-date">{{ ed.date | display_date }}</span>
+              <span class="archive-tag">
+                {{ 'Sunday Review' if ed.mode == 'sunday' else 'Daily' }} · {{ ed.stats.published_stories }} stories · ~{{ ed.stats.read_minutes }} min
+              </span>
+            </div>
+            {% if ed.editor_note %}
+            <p class="archive-note">{{ ed.editor_note }}</p>
+            {% endif %}
+          </a>
+        </li>
+        {% else %}
+        <li class="quiet-day">No archived editions yet.</li>
+        {% endfor %}
+      </ul>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('mp-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      function apply(theme) {
+        root.setAttribute('data-theme', theme);
+        btn.textContent = theme === 'dark' ? 'Paper mode' : 'Dark mode';
+      }
+      apply(saved || (prefersDark ? 'dark' : 'light'));
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('mp-theme', next);
+        apply(next);
+      });
+    })();
+  </script>
+</body>
+</html>

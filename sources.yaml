@@ -1,0 +1,91 @@
+# Starter RSS & Feed Sources for Morning Paper
+# All sources below are free, publicly accessible, and low-sensationalism.
+# We can verify/prune any feed URLs when we build the fetcher script.
+
+sections:
+  us_national:
+    title: "US National"
+    max_stories: 4
+    feeds:
+      - name: "NPR National"
+        url: "https://feeds.npr.org/1003/rss.xml"
+      - name: "PBS NewsHour Politics"
+        url: "https://www.pbs.org/newshour/feeds/rss/politics"
+      - name: "PBS NewsHour Economy"
+        url: "https://www.pbs.org/newshour/feeds/rss/economy"
+      - name: "BBC US & Canada"
+        url: "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+
+  world:
+    title: "World"
+    max_stories: 4
+    feeds:
+      - name: "BBC World"
+        url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      - name: "NPR World"
+        url: "https://feeds.npr.org/1004/rss.xml"
+      - name: "Al Jazeera All"
+        url: "https://www.aljazeera.com/xml/rss/all.xml"
+
+  singapore:
+    title: "Singapore"
+    max_stories: 3
+    feeds:
+      - name: "CNA Singapore"
+        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
+      - name: "CNA Asia"
+        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+      - name: "CNA Business"
+        url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"
+
+  boston:
+    title: "Boston & MetroWest"
+    max_stories: 3
+    feeds:
+      - name: "WBUR News"
+        url: "https://rss.wbur.org/wbur/rss"
+      - name: "GBH News"
+        url: "https://www.wgbh.org/news.rss"
+      - name: "CommonWealth Beacon"
+        url: "https://commonwealthbeacon.org/feed"
+      - name: "MassLive"
+        url: "https://www.masslive.com/arc/outboundfeeds/rss/?outputType=xml"
+      - name: "Universal Hub"
+        url: "https://www.universalhub.com/rss.xml"
+
+  san_diego:
+    title: "San Diego"
+    max_stories: 2
+    feeds:
+      - name: "KPBS News"
+        url: "https://www.kpbs.org/index.rss"
+      - name: "Voice of San Diego"
+        url: "https://voiceofsandiego.org/feed/"
+
+  tech_ai:
+    title: "Tech & AI"
+    max_stories: 3
+    feeds:
+      - name: "Ars Technica"
+        url: "https://feeds.arstechnica.com/arstechnica/index"
+      - name: "MIT Technology Review"
+        url: "https://www.technologyreview.com/feed/"
+      - name: "Simon Willison's Weblog"
+        url: "https://simonwillison.net/atom/everything/"
+      - name: "OpenAI News"
+        url: "https://openai.com/news/rss.xml"
+      - name: "Google DeepMind Blog"
+        url: "https://deepmind.google/blog/rss.xml"
+
+  sports:
+    title: "Sports — Football & Cricket"
+    max_stories: 3
+    feeds:
+      - name: "BBC Sport Football"
+        url: "https://feeds.bbci.co.uk/sport/football/rss.xml"
+      - name: "The Guardian Football"
+        url: "https://www.theguardian.com/football/rss"
+      - name: "ESPNcricinfo News"
+        url: "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"
+      - name: "BBC Sport Cricket"
+        url: "https://feeds.bbci.co.uk/sport/cricket/rss.xml"

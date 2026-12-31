@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-30",
+  "mode": "daily",
+  "generated_at": "2026-12-30T21:05:20.084140-05:00",
+  "models": {
+    "stage1": "gemini-3.5-flash-lite",
+    "stage2": "gemini-3.8-flash"
+  },
+  "editor_note": "Today's edition covers US strikes in Havana, California storm disruptions, holiday ceasefires in Eastern Europe, and domestic policy shifts across Singapore and Massachusetts.",
+  "stats": {
+    "raw_articles_scanned": 290,
+    "stage1_clusters": 17,
+    "published_stories": 12,
+    "read_minutes": 4
+  },
+  "sections": [
+    {
+      "key": "us_national",
+      "title": "US National",
+      "max_stories": 4,
+      "stories": [
+        {
+          "headline": "Trump Formally Notifies Congress of Military Airstrikes in Havana",
+          "summary": "President Donald Trump has delivered a formal notification to Congress regarding US military airstrikes directed at a naval shipyard and port warehouse in Havana, Cuba. The administration characterized the operation as a limited, measured strike against a facility allegedly linked to attack drones, citing national security obligations. Cuban President Miguel Díaz-Canel condemned the operation, while United Nations Secretary-General António Guterres criticized the military action as a violation of international law.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "PBS NewsHour Politics",
+              "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+              "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+            },
+            {
+              "source": "BBC US & Canada",
+              "title": "Watch: On the ground in Cuba after US strikes",
+              "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC US & Canada",
+              "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "headline": "California Storm Causes Widespread Flooding and Forces Rose Parade Postponement",
+          "summary": "A severe winter storm brought heavy rain, high winds, and coastal surf across California, submerging vehicles and prompting regional flood warnings. The severe conditions led organizers to postpone Pasadena's annual Rose Parade, marking the first weather-related delay in the event's 137-year history. Meteorologists expect hazardous driving conditions, mountain snow, and further coastal impacts to persist through the holiday period.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC US & Canada",
+              "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+              "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "NPR National",
+              "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World",
+      "max_stories": 4,
+      "stories": [
+        {
+          "headline": "Second 48-Hour Holiday Ceasefire Takes Effect Between Ukraine and Russia",
+          "summary": "A 48-hour New Year truce between Ukrainian and Russian forces took effect following a series of deadly strikes across both territories. The temporary pause is scheduled to continue through the evening of January 1. Kremlin officials also indicated that preliminary talks regarding a wider settlement could be pursued in the coming month.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "Al Jazeera All",
+              "title": "New Ukraine peace talks possible in January, Kremlin says",
+              "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "headline": "Israeli Drone Strike Hits Passenger Bus in Tripoli, Lebanon",
+          "summary": "An Israeli military drone strike targeted a Syrian passenger bus in the northern Lebanese city of Tripoli. The attack marks the first documented Israeli strike in northern Lebanon since June. The Israeli military claimed the vehicle was transporting weapons intended for Hezbollah, while the Lebanese army reported finding no munitions at the site.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+            },
+            {
+              "source": "Al Jazeera All",
+              "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+              "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "title": "Singapore",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Singapore Authorities Flag Maybank Vulnerabilities and Police Service Data Breach",
+          "summary": "The Cyber Security Agency and Monetary Authority of Singapore disclosed that authentication flaws in Maybank Singapore allowed an attacker to execute unauthorized transactions. Concurrently, the Singapore Police Force reported an unauthorized breach of two e-services that accessed the personal records of more than 200 individuals. In response to heightened threats, the Association of Banks in Singapore stated institutions may adjust transaction limits and confirmed customer accounts will be reimbursed for verified security breaches.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "Two SPF e-services hit by cybersecurity incident; personal information of more than 200 people accessed",
+              "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+            },
+            {
+              "source": "CNA Singapore",
+              "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+            },
+            {
+              "source": "CNA Singapore",
+              "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+              "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+            }
+          ]
+        },
+        {
+          "headline": "Over One Million HDB Households to Receive Doubled U-Save and S&CC Rebates",
+          "summary": "More than one million Singaporean households residing in Housing and Development Board flats will receive doubled rebates in January to assist with utility expenses. Disbursed amounts will range between S$110 and S$190 in U-Save credits depending on flat size, alongside up to a half-month rebate on service and conservancy charges. The relief package forms part of the government's ongoing domestic household support program.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "More than 1 million HDB households to receive double U-Save, S&CC rebates in January",
+              "url": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441"
+            }
+          ]
+        },
+        {
+          "headline": "Singapore Utility Tariffs to Increase for First Quarter of the Year",
+          "summary": "Regulated electricity and gas tariffs in Singapore will rise from January through March, the Energy Market Authority announced. Regulators attributed the price adjustments to shifting global fuel prices influenced by ongoing geopolitical tensions in the Middle East. The revised rates will apply across residential and commercial accounts through the end of the quarter.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "Higher electricity and gas tariffs from January to March",
+              "url": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boston",
+      "title": "Boston & MetroWest",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Massachusetts Lawmakers Pass Public Records and Campaign Finance Measures",
+          "summary": "In the concluding days of their two-year legislative session, Massachusetts lawmakers reached consensus on several prominent policy measures sent to Governor Maura Healey. The package includes revisions to state public records statutes, updates to ballot campaign finance rules, and expansions to animal anti-cruelty standards. The session ended amid heightened scrutiny over legislative transparency protocols on Beacon Hill.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CommonWealth Beacon",
+              "title": "Controversial transparency vote puts pressure on Healey as lawmakers carve through to-do list",
+              "url": "https://commonwealthbeacon.org/government/state-government/controversial-transparency-vote-puts-pressure-on-healey-as-lawmakers-carve-through-to-do-list/"
+            },
+            {
+              "source": "WBUR News",
+              "title": "In a flurry of activity, Beacon Hill lawmakers send Healey a public records rewrite and more",
+              "url": "https://www.wbur.org/news/2026/12/30/beacon-hill-lawmakers-end-of-year-legislation-public-records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "title": "San Diego",
+      "max_stories": 2,
+      "stories": []
+    },
+    {
+      "key": "tech_ai",
+      "title": "Tech & AI",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Hackers Steal Underlying Source Code for Google's Gemini AI Models",
+          "summary": "Federal investigators are searching for cyberattackers who exfiltrated core software that powers Google's Gemini artificial intelligence platforms. The intrusion occurred after unauthorized actors compromised employee access credentials during the holiday week. Cybersecurity specialists noted that access to proprietary model code could facilitate attempts to reverse-engineer system architectures and circumvent built-in safety controls.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "NPR National",
+              "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+            },
+            {
+              "source": "BBC US & Canada",
+              "title": "Google says cutting-edge AI code stolen in Christmas hack",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "WBUR News",
+              "title": "Cybersecurity experts raise alarms after hackers steal code for Google's most advanced AI models",
+              "url": "https://www.wbur.org/hereandnow/2026/12/30/cybersecurity-google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "title": "Sports — Football & Cricket",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Liverpool Recover from Two Goals Down to Defeat Aston Villa 5-2",
+          "summary": "Liverpool rallied from an early two-goal deficit at Villa Park to defeat Aston Villa 5-2 in Premier League competition. The momentum shifted after Aston Villa defender Tyrone Mings was sent off late in the opening half. Liverpool capitalized with five unanswered goals, including a late score from Federico Chiesa, to claim all three points away from home.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+              "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss"
+            },
+            {
+              "source": "BBC Sport Football",
+              "title": "Liverpool score five as they fight back to beat 10-man Villa",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian Football",
+              "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+              "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+            }
+          ]
+        },
+        {
+          "headline": "Manchester United Defeat Sunderland 2-0 to Secure Consecutive League Wins",
+          "summary": "Manchester United claimed a 2-0 victory over Sunderland at Old Trafford to record their second consecutive Premier League win under Mauricio Pochettino. Marcus Rashford opened the scoring in the first half before providing the assist for Bruno Fernandes to double the lead. The victory lifted Manchester United to 15th in the league table heading into the new year.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC Sport Football",
+              "title": "Man Utd beat Sunderland to earn consecutive wins",
+              "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian Football",
+              "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+              "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report"
+            }
+          ]
+        },
+        {
+          "headline": "Rain Curtains Final Day of Boxing Day Test to Preserve New Zealand's Series Lead",
+          "summary": "Persistent rain at the Melbourne Cricket Ground washed out the concluding overs of the Boxing Day Test, resulting in a draw between Australia and New Zealand. Set a fourth-innings pursuit of 201 runs in 45 overs, New Zealand were halted shortly after tea by incoming storms. The draw maintains New Zealand's 1-0 advantage in the series heading into the final Test match in Sydney.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "ESPNcricinfo News",
+              "title": "Latham: 'Unfortunately mother nature got in the way'",
+              "url": "https://www.cricinfo.com/ci/content/story/1568855.html?ex_cid=OTC-RSS"
+            },
+            {
+              "source": "ESPNcricinfo News",
+              "title": "Rain denies thrilling finish to MCG Test after Nathan Smith takes six",
+              "url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_log": [
+    {
+      "section": "US National",
+      "candidate": "Snapchat Parent Child Safety Settlement",
+      "concrete_event": "Snap agreed to pay up to $500 million to settle child safety claims and institute daily screen-time limits for teens in several states.",
+      "score": 6,
+      "reason": "Corporate legal settlement falls below the bar for major federal regulatory or national statutory shifts."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Civil Settlement Reached in Boston School Bus Fatality",
+      "concrete_event": "The family of a child killed by a school bus in 2025 agreed to a civil settlement with Boston Public Schools contractor Transdev.",
+      "score": 5,
+      "reason": "Single-case civil settlement falls below the threshold for broader regional public policy or transit operations."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Nor'easter Strands Seabirds Along Massachusetts Coast",
+      "concrete_event": "Gale winds from a nor'easter stranded flocks of arctic dovekies along coastal Massachusetts areas.",
+      "score": 4,
+      "reason": "Local wildlife rehabilitation event without regional civic, regulatory, or public infrastructure consequences."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "Cal Fire San Diego Chief DUI Allegation",
+      "concrete_event": "The chief of Cal Fire San Diego was charged with off-duty misdemeanor driving under the influence in Riverside County.",
+      "score": 4,
+      "reason": "Individual off-duty misdemeanor charge does not meet the bar for regional civic or safety developments."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "Coast Guard Suspends Maritime Search Off San Diego",
+      "concrete_event": "The US Coast Guard ended an ocean search operation for an individual missing following a maritime interdiction off San Diego.",
+      "score": 5,
+      "reason": "Routine local maritime enforcement incident without wider regional infrastructure or civic consequence."
+    }
+  ]
+}

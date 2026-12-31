@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Archive — The Morning Paper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Edition controls">
+      <div class="topbar-left">
+        <a href="index.html" class="nav-link">← Latest Edition</a>
+      </div>
+      <button id="theme-toggle" class="theme-btn" type="button">Dark mode</button>
+    </nav>
+
+    <header class="masthead">
+      <p class="edition-kicker">Back Issues</p>
+      <h1 class="paper-title">The Morning Paper</h1>
+    </header>
+
+    <main>
+      <ul class="archive-list">
+        
+        <li class="archive-item">
+          <a href="editions/2026-12-30.html" class="archive-link">
+            <div class="archive-row">
+              <span class="archive-date">Wednesday, December 30, 2026</span>
+              <span class="archive-tag">
+                Daily · 12 stories · ~4 min
+              </span>
+            </div>
+            
+            <p class="archive-note">Today&#39;s edition covers US strikes in Havana, California storm disruptions, holiday ceasefires in Eastern Europe, and domestic policy shifts across Singapore and Massachusetts.</p>
+            
+          </a>
+        </li>
+        
+      </ul>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('mp-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      function apply(theme) {
+        root.setAttribute('data-theme', theme);
+        btn.textContent = theme === 'dark' ? 'Paper mode' : 'Dark mode';
+      }
+      apply(saved || (prefersDark ? 'dark' : 'light'));
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('mp-theme', next);
+        apply(next);
+      });
+    })();
+  </script>
+</body>
+</html>
