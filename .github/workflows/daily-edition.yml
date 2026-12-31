@@ -39,7 +39,7 @@ jobs:
       - name: Generate and render edition
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          STAGE1_MODEL: ${{ vars.STAGE1_MODEL || 'gemini-3.5-flash-lite' }}
+          STAGE1_MODEL: ${{ vars.STAGE1_MODEL || 'gemini-3.5-flash' }}
           STAGE2_MODEL: ${{ vars.STAGE2_MODEL || 'gemini-3.8-flash' }}
         run: |
           MODE="${{ github.event.inputs.mode || 'auto' }}"

@@ -18,7 +18,7 @@ Report **concrete real-world changes**, not noise:
 
 ## 2. Pacing, Volume & The Silence Rule
 
-- **Target Reading Length:** ~10 minutes total (roughly **8–14 stories** across all sections on a typical weekday; fewer on genuinely quiet days).
+- **Target Reading Length:** ~10 minutes total (roughly **10–18 stories** across all sections on a typical weekday; fewer on genuinely quiet days).
 - **Per-Story Format:**
   - **Headline:** Dry, specific, factual, and calm. Strip all sensationalism (no ALL CAPS, no "slams / blasts / shocks / sparks fury / breaks silence").
   - **Summary (3–5 sentences):** Cover (1) *What concretely happened*, (2) *Key context or numbers*, and (3) *Why it matters / what happens next*.
@@ -33,11 +33,11 @@ Report **concrete real-world changes**, not noise:
 
 ## 3. Section-by-Section Editorial Bars
 
-### 1. US National *(Cap: 3–4 stories/day)*
+### 1. US National *(Cap: up to 5 stories/day)*
 - **Include:** Passed federal legislation, signed executive orders, Supreme Court & major federal appellate rulings, Federal Reserve & major macroeconomic data (CPI, jobs, GDP), major federal regulatory shifts, major national infrastructure/aviation/energy/disaster events.
 - **Reject:** Congressional floor speeches, social media statements by politicians or billionaires without concrete policy action, campaign horse-race polling, celebrity news, and isolated small-town incidents framed as national cultural flashpoints.
 
-### 2. World *(Cap: 3–4 stories/day)*
+### 2. World *(Cap: up to 5 stories/day)*
 - **Include:** Major geopolitical shifts, wars/ceasefires/treaties, national elections in major economies or key regions, major international trade/sanctions actions, global economic/energy shocks, major natural disasters.
 - **Reject:** Routine diplomatic meetings with no concrete agreement, minor local crime/politics in other countries, royalty/celebrity gossip.
 
@@ -53,7 +53,7 @@ Report **concrete real-world changes**, not noise:
 - **Include:** Major regional civic/policy developments, wildfires/severe weather/water supply, border/port/transit/airport infrastructure changes, major local economic or defense/biotech news.
 - **Reject:** Minor local incidents, beach/tourism fluff, small municipal disputes unless affecting the broader metro area.
 
-### 6. Tech & AI *(Cap: 2–3 stories/day)*
+### 6. Tech & AI *(Cap: up to 4 stories/day)*
 - **Include:** Actual launches of notable AI models, developer tools, hardware, or major software releases; peer-reviewed or high-impact AI/CS research breakthroughs; concrete tech/AI regulation or antitrust rulings; major earnings, acquisitions, or leadership changes at consequential tech companies; critical cybersecurity breaches/vulnerabilities.
 - **Reject:** "AI will save/destroy humanity" opinion essays, unverified product leak rumors, minor app UI tweaks, routine funding rounds for small startups, social media feuds between tech founders.
 
@@ -154,7 +154,7 @@ Use these examples to calibrate editorial judgment. Whenever a noisy article sli
 1. **Stage 1 (Fast Model — Triage & Clustering):**
    - Ingest raw RSS items from the last 24h (or 7d for Sunday).
    - Group duplicate articles covering the same event (multi-source coverage is a positive signal of importance).
-   - Discard obvious noise (rumors, op-eds, listicles, crime blotter, clickbait) and pass the top ~25–35 candidate clusters to Stage 2.
+   - Discard obvious noise (rumors, op-eds, listicles, crime blotter, clickbait) and pass up to **50 candidate clusters** (60 for Sunday) to Stage 2.
 2. **Stage 2 (Reasoning Model — Final Editorial Cut & Broadsheet Writing):**
    - For every candidate cluster, explicitly determine:
      - `concrete_event`: One sentence stating what physically, legally, or competitively changed. (If no concrete event exists, reject.)

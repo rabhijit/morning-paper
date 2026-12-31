@@ -40,7 +40,7 @@ def get_api_key() -> str:
 
 
 def get_stage1_model() -> str:
-    return os.getenv("STAGE1_MODEL", "gemini-3.5-flash-lite").strip()
+    return os.getenv("STAGE1_MODEL", "gemini-3.5-flash").strip()
 
 
 def get_stage2_model() -> str:

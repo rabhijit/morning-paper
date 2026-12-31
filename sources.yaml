@@ -1,27 +1,36 @@
-# Starter RSS & Feed Sources for Morning Paper
-# All sources below are free, publicly accessible, and low-sensationalism.
-# We can verify/prune any feed URLs when we build the fetcher script.
+# Curated Free, Low-Noise RSS Feeds for The Morning Paper
+# All sources below are free (no hard paywalls) and verified live.
 
 sections:
   us_national:
     title: "US National"
-    max_stories: 4
+    max_stories: 5
     feeds:
+      - name: "PBS NewsHour Headlines"
+        url: "https://www.pbs.org/newshour/feeds/rss/headlines"
       - name: "NPR National"
         url: "https://feeds.npr.org/1003/rss.xml"
-      - name: "PBS NewsHour Politics"
-        url: "https://www.pbs.org/newshour/feeds/rss/politics"
-      - name: "PBS NewsHour Economy"
-        url: "https://www.pbs.org/newshour/feeds/rss/economy"
+      - name: "NPR Business"
+        url: "https://feeds.npr.org/1006/rss.xml"
+      - name: "CBS News US"
+        url: "https://www.cbsnews.com/latest/rss/us"
+      - name: "CNBC Top News"
+        url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
       - name: "BBC US & Canada"
         url: "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+      - name: "SCOTUSblog"
+        url: "https://www.scotusblog.com/feed/"
 
   world:
     title: "World"
-    max_stories: 4
+    max_stories: 5
     feeds:
       - name: "BBC World"
         url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      - name: "BBC Business"
+        url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+      - name: "The Guardian World"
+        url: "https://www.theguardian.com/world/rss"
       - name: "NPR World"
         url: "https://feeds.npr.org/1004/rss.xml"
       - name: "Al Jazeera All"
@@ -61,17 +70,29 @@ sections:
         url: "https://www.kpbs.org/index.rss"
       - name: "Voice of San Diego"
         url: "https://voiceofsandiego.org/feed/"
+      - name: "Times of San Diego"
+        url: "https://timesofsandiego.com/feed/"
 
   tech_ai:
     title: "Tech & AI"
-    max_stories: 3
+    max_stories: 4
     feeds:
+      - name: "BBC Technology"
+        url: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      - name: "The Guardian Tech"
+        url: "https://www.theguardian.com/uk/technology/rss"
       - name: "Ars Technica"
         url: "https://feeds.arstechnica.com/arstechnica/index"
+      - name: "TechCrunch"
+        url: "https://techcrunch.com/feed/"
+      - name: "The Verge"
+        url: "https://www.theverge.com/rss/index.xml"
       - name: "MIT Technology Review"
         url: "https://www.technologyreview.com/feed/"
       - name: "Simon Willison's Weblog"
         url: "https://simonwillison.net/atom/everything/"
+      - name: "HN Frontpage 200+"
+        url: "https://hnrss.org/frontpage?points=200"
       - name: "OpenAI News"
         url: "https://openai.com/news/rss.xml"
       - name: "Google DeepMind Blog"
@@ -85,6 +106,8 @@ sections:
         url: "https://feeds.bbci.co.uk/sport/football/rss.xml"
       - name: "The Guardian Football"
         url: "https://www.theguardian.com/football/rss"
+      - name: "ESPN Soccer"
+        url: "https://www.espn.com/espn/rss/soccer/news"
       - name: "ESPNcricinfo News"
         url: "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"
       - name: "BBC Sport Cricket"

@@ -2,10 +2,12 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 from datetime import datetime
 from typing import Literal
 
 from google import genai
+from google.genai import errors as genai_errors
 from google.genai import types
 from pydantic import BaseModel, Field
 
@@ -156,6 +158,49 @@ def build_genai_client() -> genai.Client:
     return genai.Client(api_key=api_key)
 
 
+def _generate_with_retry(
+    client: genai.Client,
+    model: str,
+    contents: str,
+    config: types.GenerateContentConfig,
+    fallback_model: str | None = None,
+) -> types.GenerateContentResponse:
+    models_to_try = [model]
+    if fallback_model and fallback_model != model:
+        models_to_try.append(fallback_model)
+
+    delays = (5, 15, 30)
+    last_exc: Exception | None = None
+    for current_model in models_to_try:
+        for attempt in range(len(delays) + 1):
+            try:
+                return client.models.generate_content(
+                    model=current_model,
+                    contents=contents,
+                    config=config,
+                )
+            except genai_errors.APIError as exc:
+                last_exc = exc
+                status = getattr(exc, "code", None)
+                retryable = status in {429, 500, 502, 503, 504}
+                if not retryable:
+                    raise
+                if attempt < len(delays):
+                    wait_s = delays[attempt]
+                    print(
+                        f"  [Retry] {current_model} returned {status}; retrying in {wait_s}s...",
+                        file=sys.stderr,
+                    )
+                    time.sleep(wait_s)
+                else:
+                    print(
+                        f"  [Fallback] {current_model} unavailable after retries ({status}).",
+                        file=sys.stderr,
+                    )
+    assert last_exc is not None
+    raise last_exc
+
+
 def _format_articles_for_stage1(
     sections: list[SectionConfig],
     articles_by_section: dict[str, list[RawArticle]],
@@ -186,7 +231,7 @@ def _run_stage1_triage(
 ) -> Stage1Output:
     model = get_stage1_model()
     raw_feed_text = _format_articles_for_stage1(sections, articles_by_section)
-    max_clusters = 45 if mode == "sunday" else 35
+    max_clusters = 60 if mode == "sunday" else 50
 
     system_prompt = (
         "You are Stage 1 (Triage & Clustering Desk) of a calm, high-signal personal newspaper.\n"
@@ -195,7 +240,7 @@ def _run_stage1_triage(
         "social media outrage with no concrete action).\n\n"
         "Rules:\n"
         "1. Keep exact article_ids from the input—never invent an ID or attach an unrelated article ID.\n"
-        "2. Assign each cluster to the single most appropriate section_key from the input.\n"
+        "2. Assign each cluster to the single most appropriate section_key from the input based on the story's actual topic.\n"
         f"3. Return at most {max_clusters} candidate clusters total across all sections.\n"
         "4. If a section has no plausible candidates, include 0 clusters for it—never pad.\n"
         "5. STRICT GROUNDING: Only include facts, names, scores, and numbers explicitly present in the linked article titles/snippets. Never invent details from memory.\n"
@@ -208,7 +253,8 @@ def _run_stage1_triage(
     )
 
     print(f"[Stage 1] Triaging & clustering with {model}...", file=sys.stderr)
-    response = client.models.generate_content(
+    response = _generate_with_retry(
+        client=client,
         model=model,
         contents=user_prompt,
         config=types.GenerateContentConfig(
@@ -217,6 +263,7 @@ def _run_stage1_triage(
             response_schema=Stage1Output,
             temperature=0.1,
         ),
+        fallback_model="gemini-3.5-flash-lite",
     )
     return Stage1Output.model_validate_json(response.text)
 
@@ -295,7 +342,8 @@ def _run_stage2_daily(
     )
 
     print(f"[Stage 2] Final editorial cut & writing with {model}...", file=sys.stderr)
-    response = client.models.generate_content(
+    response = _generate_with_retry(
+        client=client,
         model=model,
         contents=user_prompt,
         config=types.GenerateContentConfig(
@@ -304,6 +352,7 @@ def _run_stage2_daily(
             response_schema=DailyEditionOutput,
             temperature=0.15,
         ),
+        fallback_model=get_stage1_model(),
     )
     return DailyEditionOutput.model_validate_json(response.text)
 
@@ -363,7 +412,8 @@ def _run_stage2_sunday(
     )
 
     print(f"[Stage 2] Writing Sunday Week in Review with {model}...", file=sys.stderr)
-    response = client.models.generate_content(
+    response = _generate_with_retry(
+        client=client,
         model=model,
         contents=user_prompt,
         config=types.GenerateContentConfig(
@@ -372,6 +422,7 @@ def _run_stage2_sunday(
             response_schema=SundayEditionOutput,
             temperature=0.15,
         ),
+        fallback_model=get_stage1_model(),
     )
     return SundayEditionOutput.model_validate_json(response.text)
 

@@ -80,7 +80,7 @@ def main() -> int:
     constitution = load_constitution()
 
     lookback_hours = 172 if mode == "sunday" else 28
-    max_per_feed = 35 if mode == "sunday" else 25
+    max_per_feed = 25 if mode == "sunday" else 18
 
     print(
         f"Morning Paper | date={edition_date} | mode={mode} | lookback={lookback_hours}h",
