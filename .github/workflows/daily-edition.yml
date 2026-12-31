@@ -1,11 +1,7 @@
 name: Publish Morning Paper
 
 on:
-  schedule:
-    # Mon-Sat at 6:00 AM EDT (10:00 UTC) / 5:00 AM EST
-    - cron: "0 10 * * 1-6"
-    # Sunday Week in Review at 7:00 AM EDT (11:00 UTC) / 6:00 AM EST
-    - cron: "0 11 * * 0"
+  # Triggered daily via external scheduler (cron-job.org) calling workflow_dispatch
   workflow_dispatch:
     inputs:
       mode:
