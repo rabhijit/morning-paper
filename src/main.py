@@ -9,6 +9,7 @@ from src.config import load_constitution, load_sources
 from src.editor import generate_edition
 from src.fetcher import fetch_all_sections
 from src.renderer import load_all_editions, render_site, save_edition_json
+from src.weather import fetch_weather
 
 EASTERN_TZ = ZoneInfo("America/New_York")
 
@@ -97,6 +98,7 @@ def main() -> int:
         return 0
 
     prior_editions = _load_prior_week_editions(edition_date) if mode == "sunday" else []
+    weather_data = fetch_weather()
     edition = generate_edition(
         constitution=constitution,
         sections=sections,
@@ -106,6 +108,7 @@ def main() -> int:
         mode=mode,
         prior_week_editions=prior_editions,
     )
+    edition["weather"] = weather_data
 
     json_path = save_edition_json(edition)
     index_path = render_site(edition)

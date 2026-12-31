@@ -13,7 +13,25 @@
   <link rel="stylesheet" href="{{ asset_prefix }}/style.css" />
 </head>
 <body>
-  <div class="page">
+  {% macro weather_svg(icon) -%}
+    {% if icon == 'sun' %}
+      <svg class="wx-icon wx-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    {% elif icon == 'partly_cloudy' %}
+      <svg class="wx-icon wx-partly" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M19.07 4.93l-1.41 1.41M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>
+    {% elif icon == 'rain' %}
+      <svg class="wx-icon wx-rain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M8 19v2M12 19v2M16 19v2"/></svg>
+    {% elif icon == 'snow' %}
+      <svg class="wx-icon wx-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M8 19h.01M12 21h.01M16 19h.01"/></svg>
+    {% elif icon == 'storm' %}
+      <svg class="wx-icon wx-storm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m13 12-3 5h4l-3 5"/></svg>
+    {% elif icon == 'fog' %}
+      <svg class="wx-icon wx-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M4 19h16M7 22h10"/></svg>
+    {% else %}
+      <svg class="wx-icon wx-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+    {% endif %}
+  {%- endmacro %}
+
+  <div class="page {% if edition.weather %}has-sidebar{% endif %}">
     <nav class="topbar" aria-label="Edition controls">
       <div class="topbar-left">
         <a href="{{ home_href }}" class="nav-link">Latest Edition</a>
@@ -64,77 +82,116 @@
       {% endif %}
     </nav>
 
-    <main>
-      {% if edition.mode == 'sunday' and edition.big_threads %}
-      <section id="big-threads" class="beat-section">
-        <div class="beat-header">
-          <h2 class="beat-title">The Week's Big Threads</h2>
-        </div>
-        {% for thread in edition.big_threads %}
-        <article class="story">
-          <p class="story-kicker">{{ thread.beat }}</p>
-          <h3 class="story-headline">{{ thread.headline }}</h3>
-          <p class="story-summary">{{ thread.summary }}</p>
-          {% if thread.sources %}
-          <p class="story-sources">
-            <span class="sources-label">Sources:</span>
-            {% for src in thread.sources %}
-              <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.source }} ↗</a>{% if not loop.last %}<span class="dot"> · </span>{% endif %}
-            {% endfor %}
-          </p>
-          {% endif %}
-        </article>
-        {% endfor %}
-      </section>
-      {% endif %}
-
-      {% for sec in edition.sections %}
-      <section id="section-{{ sec.key }}" class="beat-section">
-        <div class="beat-header">
-          <h2 class="beat-title">{{ sec.title }}</h2>
-        </div>
-
-        {% if sec.stories %}
-          {% for story in sec.stories %}
+    <div class="broadsheet-grid">
+      <main class="main-column">
+        {% if edition.mode == 'sunday' and edition.big_threads %}
+        <section id="big-threads" class="beat-section">
+          <div class="beat-header">
+            <h2 class="beat-title">The Week's Big Threads</h2>
+          </div>
+          {% for thread in edition.big_threads %}
           <article class="story">
-            <h3 class="story-headline">{{ story.headline }}</h3>
-            <p class="story-summary">{{ story.summary }}</p>
-            {% if story.sources %}
+            <p class="story-kicker">{{ thread.beat }}</p>
+            <h3 class="story-headline">{{ thread.headline }}</h3>
+            <p class="story-summary">{{ thread.summary }}</p>
+            {% if thread.sources %}
             <p class="story-sources">
-              <span class="sources-label">Read more:</span>
-              {% for src in story.sources %}
+              <span class="sources-label">Sources:</span>
+              {% for src in thread.sources %}
                 <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.source }} ↗</a>{% if not loop.last %}<span class="dot"> · </span>{% endif %}
               {% endfor %}
             </p>
             {% endif %}
           </article>
           {% endfor %}
-        {% else %}
-          <p class="quiet-day">Quiet day — nothing major crossed the bar.</p>
+        </section>
         {% endif %}
-      </section>
-      {% endfor %}
 
-      {% if edition.mode == 'sunday' and edition.looking_ahead %}
-      <section id="looking-ahead" class="beat-section">
-        <div class="beat-header">
-          <h2 class="beat-title">Looking Ahead</h2>
+        {% for sec in edition.sections %}
+        <section id="section-{{ sec.key }}" class="beat-section">
+          <div class="beat-header">
+            <h2 class="beat-title">{{ sec.title }}</h2>
+          </div>
+
+          {% if sec.stories %}
+            {% for story in sec.stories %}
+            <article class="story">
+              <h3 class="story-headline">{{ story.headline }}</h3>
+              <p class="story-summary">{{ story.summary }}</p>
+              {% if story.sources %}
+              <p class="story-sources">
+                <span class="sources-label">Read more:</span>
+                {% for src in story.sources %}
+                  <a href="{{ src.url }}" target="_blank" rel="noopener noreferrer">{{ src.source }} ↗</a>{% if not loop.last %}<span class="dot"> · </span>{% endif %}
+                {% endfor %}
+              </p>
+              {% endif %}
+            </article>
+            {% endfor %}
+          {% else %}
+            <p class="quiet-day">Quiet day — nothing major crossed the bar.</p>
+          {% endif %}
+        </section>
+        {% endfor %}
+
+        {% if edition.mode == 'sunday' and edition.looking_ahead %}
+        <section id="looking-ahead" class="beat-section">
+          <div class="beat-header">
+            <h2 class="beat-title">Looking Ahead</h2>
+          </div>
+          <ul class="ahead-list">
+            {% for item in edition.looking_ahead %}
+            <li class="ahead-item">
+              <div class="ahead-meta">
+                <span class="ahead-date">{{ item.date_label }}</span>
+                <span class="dot" aria-hidden="true">·</span>
+                <span class="ahead-beat">{{ item.beat }}</span>
+              </div>
+              <p class="ahead-event"><strong>{{ item.event }}</strong> — {{ item.why_to_watch }}</p>
+            </li>
+            {% endfor %}
+          </ul>
+        </section>
+        {% endif %}
+      </main>
+
+      {% if edition.weather %}
+      <aside class="weather-sidebar" aria-label="Weather forecast">
+        <div class="weather-sticky">
+          <div class="beat-header">
+            <h2 class="beat-title">Weather</h2>
+          </div>
+          <div class="weather-cards">
+            {% for city in edition.weather %}
+            <section class="wx-card">
+              <div class="wx-head">
+                <div>
+                  <h3 class="wx-city">{{ city.name }}</h3>
+                  <span class="wx-sub">{{ city.day_label }} · {{ city.subtitle }}</span>
+                </div>
+                <div class="wx-hl" aria-label="High {{ city.high }}, Low {{ city.low }}">
+                  <span class="wx-high">{{ city.high }}{{ city.unit }}</span>
+                  <span class="wx-low">{{ city.low }}°</span>
+                </div>
+              </div>
+              <p class="wx-summary">{{ city.summary }}</p>
+              <div class="wx-strip" role="list" aria-label="{{ city.name }} hourly forecast">
+                {% for slot in city.hourly %}
+                <div class="wx-slot" role="listitem" title="{{ slot.label }}: {{ slot.condition }}, {{ slot.temp }}{{ city.unit }}{% if slot.precip_prob >= 20 %} ({{ slot.precip_prob }}% precip){% endif %}">
+                  <span class="wx-time">{{ slot.label }}</span>
+                  {{ weather_svg(slot.icon) }}
+                  <span class="wx-temp">{{ slot.temp }}°</span>
+                  <span class="wx-precip">{% if slot.precip_prob >= 20 %}{{ slot.precip_prob }}%{% else %}&nbsp;{% endif %}</span>
+                </div>
+                {% endfor %}
+              </div>
+            </section>
+            {% endfor %}
+          </div>
         </div>
-        <ul class="ahead-list">
-          {% for item in edition.looking_ahead %}
-          <li class="ahead-item">
-            <div class="ahead-meta">
-              <span class="ahead-date">{{ item.date_label }}</span>
-              <span class="dot" aria-hidden="true">·</span>
-              <span class="ahead-beat">{{ item.beat }}</span>
-            </div>
-            <p class="ahead-event"><strong>{{ item.event }}</strong> — {{ item.why_to_watch }}</p>
-          </li>
-          {% endfor %}
-        </ul>
-      </section>
+      </aside>
       {% endif %}
-    </main>
+    </div>
 
     <footer class="edition-end">
       <div class="end-ornament" aria-hidden="true">◆</div>

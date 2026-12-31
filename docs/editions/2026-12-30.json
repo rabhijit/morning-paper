@@ -318,5 +318,217 @@
       "score": 5,
       "reason": "Routine local maritime enforcement incident without wider regional infrastructure or civic consequence."
     }
+  ],
+  "weather": [
+    {
+      "key": "boston",
+      "name": "Boston",
+      "subtitle": "MetroWest · MA",
+      "day_label": "Today",
+      "date": "2026-12-31",
+      "unit": "°F",
+      "high": 39,
+      "low": 30,
+      "icon": "cloud",
+      "summary": "Mostly cloudy and dry today, high near 39°F and low of 30°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 30,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "8a",
+          "temp": 30,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "10a",
+          "temp": 33,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "12p",
+          "temp": 37,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "2p",
+          "temp": 39,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "4p",
+          "temp": 36,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "6p",
+          "temp": 32,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        },
+        {
+          "label": "8p",
+          "temp": 32,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "name": "San Diego",
+      "subtitle": "California",
+      "day_label": "Thu",
+      "date": "2026-12-31",
+      "unit": "°F",
+      "high": 66,
+      "low": 56,
+      "icon": "rain",
+      "summary": "Mostly cloudy and dry on Thursday, high near 66°F and low of 56°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 56,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 20
+        },
+        {
+          "label": "8a",
+          "temp": 58,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 13
+        },
+        {
+          "label": "10a",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 11
+        },
+        {
+          "label": "12p",
+          "temp": 64,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 15
+        },
+        {
+          "label": "2p",
+          "temp": 66,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 17
+        },
+        {
+          "label": "4p",
+          "temp": 62,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 25
+        },
+        {
+          "label": "6p",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 20
+        },
+        {
+          "label": "8p",
+          "temp": 61,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 14
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "name": "Singapore",
+      "subtitle": "SGT",
+      "day_label": "Today",
+      "date": "2026-12-31",
+      "unit": "°C",
+      "high": 30,
+      "low": 24,
+      "icon": "storm",
+      "summary": "Thunderstorms possible this afternoon, high near 30°C and low of 24°C.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 24,
+          "icon": "fog",
+          "condition": "Foggy",
+          "precip_prob": 58
+        },
+        {
+          "label": "8a",
+          "temp": 24,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 39
+        },
+        {
+          "label": "10a",
+          "temp": 25,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 41
+        },
+        {
+          "label": "12p",
+          "temp": 28,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 64
+        },
+        {
+          "label": "2p",
+          "temp": 26,
+          "icon": "storm",
+          "condition": "Thunderstorms",
+          "precip_prob": 98
+        },
+        {
+          "label": "4p",
+          "temp": 27,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 100
+        },
+        {
+          "label": "6p",
+          "temp": 26,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 97
+        },
+        {
+          "label": "8p",
+          "temp": 25,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 84
+        }
+      ]
+    }
   ]
 }
