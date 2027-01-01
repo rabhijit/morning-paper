@@ -1,0 +1,771 @@
+{
+  "date": "2027-01-01",
+  "mode": "daily",
+  "generated_at": "2027-01-01T06:00:30.088894-05:00",
+  "models": {
+    "stage1": "gemini-3.5-flash",
+    "stage2": "gemini-3.8-flash"
+  },
+  "editor_note": "The New Year begins with significant statutory trade restrictions and regulatory updates taking effect, alongside seasonal ceasefires, regional weather advisories, and frontier model launches.",
+  "stats": {
+    "raw_articles_scanned": 297,
+    "stage1_clusters": 45,
+    "published_stories": 22,
+    "read_minutes": 8
+  },
+  "sections": [
+    {
+      "key": "us_national",
+      "title": "US National",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "President Signs Legislation Barring Chinese Vehicles From United States Market",
+          "summary": "President Donald Trump signed legislation prohibiting the manufacture, sale, or import of Chinese vehicles in the United States for at least 15 years. The federal statute represents one of Washington's most substantial automotive trade interventions in decades. Lawmakers and administration officials cited national security risks and domestic auto industry employment as the principal justifications for the restrictions.",
+          "significance_score": 9,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "News Wrap: Torrential rains cause flooding in California",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california"
+            }
+          ]
+        },
+        {
+          "headline": "United States Increases Tariffs on Canadian Vehicles and Automotive Parts to 35 Percent",
+          "summary": "President Donald Trump raised U.S. tariffs on Canadian passenger vehicles and core automotive parts to 35 percent, up from the prior 25 percent rate. The White House stated the action was taken to counter Canadian levies and practices that it argued undermine American national security. The increase directly affects cross-border supply chains for the North American automobile manufacturing sector.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+              "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+            },
+            {
+              "source": "CNBC Top News",
+              "title": "Trump hikes Canada auto tariffs to 35%",
+              "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+            },
+            {
+              "source": "NPR Business",
+              "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            }
+          ]
+        },
+        {
+          "headline": "Federal Government Imposes 15 Percent Tariff on Refined Copper Imports",
+          "summary": "President Donald Trump imposed a 15 percent tariff on U.S. imports of refined copper, taking effect January 1. Under the order, the import levy is scheduled to increase to 30 percent in 2028. Following the announcement, copper futures recorded their largest single-session price rally since July 2025.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNBC Top News",
+              "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+            }
+          ]
+        },
+        {
+          "headline": "President Signs Aviation Safety Bill Requiring Collision Avoidance Systems in Congested Airspace",
+          "summary": "President Donald Trump signed the Rotorcraft Operations Transparency and Oversight Reform Act into law. The measure requires civilian and military aircraft operating within crowded airspace near airports to be equipped with tracking systems that help pilots detect nearby traffic, with one narrow exception. The statutory requirements follow safety investigations and recommendations stemming from a 2025 midair collision.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+              "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+            }
+          ]
+        },
+        {
+          "headline": "Virginia Declares State of Emergency Over Escalating Cyberattacks",
+          "summary": "Virginia has formally declared a state of emergency in response to an escalation of cyberattacks targeting state systems. The declaration makes Virginia the fifth state to take emergency action against ongoing digital threats, joining Maryland, Kansas, Wyoming, and Missouri. The measure enables state agencies to deploy specialized emergency coordination and resources to protect critical networks.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "Virginia is 5th state to declare emergency over cyberattacks",
+              "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "Russia and Ukraine Enact 48-Hour New Year Ceasefire and Swap Hundreds of Prisoners",
+          "summary": "Russian and Ukrainian forces entered a temporary 48-hour ceasefire over the New Year holiday, facilitating an exchange of hundreds of prisoners of war. While the truce largely held across major sectors of the front lines, localized skirmishes and drone strikes were reported, including strikes in Kharkiv that caused civilian casualties. A third seasonal truce between the belligerents is scheduled for January 6 to January 8 for Orthodox Christmas.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "NPR World",
+              "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+            },
+            {
+              "source": "The Guardian World",
+              "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+              "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+            }
+          ]
+        },
+        {
+          "headline": "United Kingdom Tobacco Ban for Citizens Born After 2008 Takes Legal Effect",
+          "summary": "Legislation establishing a smoke-free generation officially came into force across the United Kingdom on January 1. Under the new statute, it is permanently illegal to sell tobacco products to anyone born on or after January 1, 2009. The measure enacts a generational phaseout designed to prevent future age cohorts from legally purchasing cigarettes and related tobacco goods.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+              "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "headline": "Democratic Republic of Congo and Eastern Rebel Groups Agree to One-Month Ceasefire",
+          "summary": "The government of the Democratic Republic of the Congo and rebel forces, including the Front for the Refoundation of the Congo, agreed to a one-month humanitarian ceasefire. The pause covers eastern regions where active fighting has severely impeded public health efforts to contain an outbreak of Ebola. The temporary halt in hostilities is intended to permit medical workers and supplies to reach isolated communities.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "The Guardian World",
+              "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        },
+        {
+          "headline": "Avalanche Kills at Least 65 People in Remote Himalayan Village in Kashmir",
+          "summary": "A massive avalanche triggered by heavy snowfall buried a remote village in the Gurez valley of Indian-controlled Kashmir, killing at least 65 people. Indian government officials reported that dozens remain unaccounted for as emergency personnel conduct search and recovery operations under extreme winter weather conditions. Local residents expressed concern over the pace of logistical response in the isolated mountainous terrain.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "NPR World",
+              "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+              "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+            }
+          ]
+        },
+        {
+          "headline": "United Kingdom Energy Price Cap Rises 26 Percent as Household Subsidies Begin",
+          "summary": "The regulatory energy price cap in the United Kingdom increased by 26 percent on January 1, raising winter electricity and natural gas expenses for millions of households. To partially offset the increase during cold weather, the government is issuing direct £100 relief payments to up to 20 million households in England this month. Energy analysts forecast that overall domestic utility bills will remain elevated through the spring despite modest projected reductions.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "BBC Business",
+              "title": "Energy bills rise for millions as price cap jumps by 26%",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "title": "Singapore",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "New Policies on Central Provident Fund Contributions, Childcare Leave, and MediSave Take Effect",
+          "summary": "Several major statutory adjustments took effect across Singapore on January 1, including higher Central Provident Fund contribution rates and increased MediSave withdrawal allowances. The updates also expand childcare leave provisions for working parents, adjust rebate tiers for electric vehicles, and advance the planned transition to ERP 2. The adjustments reflect coordinated government efforts addressing cost-of-living requirements and family support systems.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+              "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946"
+            }
+          ]
+        },
+        {
+          "headline": "Johor Bahru–Singapore RTS Link Finishes System Testing Ahead of Scheduled 2027 Launch",
+          "summary": "The Johor Bahru–Singapore Rapid Transit System Link completed comprehensive systems testing and trial runs. With engineering trials concluded, the cross-border rail link now enters its regulatory licensing phase prior to its scheduled opening for passenger service in February 2027. Once operational, the transit connection is designed to significantly alleviate cross-border congestion between Singapore and Malaysia.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
+              "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626"
+            }
+          ]
+        },
+        {
+          "headline": "Singapore Mobilizes National Resources to Confront Surge in Digital Attacks",
+          "summary": "Prime Minister Lawrence Wong announced that Singapore is deploying all available cybersecurity resources to counter an unprecedented rise in cyberattacks. In his New Year message, Wong noted that Singapore recorded more cyber incidents in December than in the preceding four months combined. The heightened defense initiative directs state and private-sector digital security agencies to tighten safeguards across essential networks.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
+              "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boston",
+      "title": "Boston & MetroWest",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Massachusetts Senate Advances Healthcare Coverage and Police Pension Legislation",
+          "summary": "During the final days of the formal legislative session, Massachusetts Senate Democrats advanced a broad statutory package expanding medical coverage and public benefits. The bill increases public access to epinephrine, mandates insurance coverage for prosthetics and orthotics, and provides additional funding for Alzheimer's disease care. The measure also updates municipal retirement formulas for police officers and overhauls school choice tuition arrangements between districts.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "GBH News",
+              "title": "Sudden movement on legislation to increase epinephrine access, benefits for police officers",
+              "url": "https://www.wgbh.org/news/politics/2026-12-31/sudden-movement-on-legislation-to-increase-epinephrine-access-benefits-for-police-officers"
+            }
+          ]
+        },
+        {
+          "headline": "Ballot Question 2 Takes Legal Effect as Massachusetts Public Defenders Begin Unionization",
+          "summary": "Voter-approved Ballot Question 2 officially took effect as Massachusetts state law on December 31. Staff at the Committee for Public Counsel Services announced that employees have initiated formal talks with multiple labor unions to pursue certification. The development permits state public defenders and legal staff to organize and collectively bargain working conditions for the first time.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "WBUR News",
+              "title": "Unionization efforts for Mass. public defenders underway as ballot measure becomes law",
+              "url": "https://www.wbur.org/news/2026/12/31/ballot-question-2-public-defenders-union-law-enacted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "title": "San Diego",
+      "max_stories": 2,
+      "stories": [
+        {
+          "headline": "California Supreme Court Denies Clemency Request for 548 Death Row Inmates",
+          "summary": "The California Supreme Court denied Governor Gavin Newsom's request to commute the capital sentences of all 548 individuals remaining on the state's death row. The blanket clemency bid was submitted ahead of the conclusion of Newsom's term in January. The judicial ruling halts the executive effort to unilaterally eliminate the state's death row population before the governor leaves office.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "California high court rejects Newsom's request on death row commutations",
+              "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+            },
+            {
+              "source": "KPBS News",
+              "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+              "url": "https://www.kpbs.org/news/politics/2026/12/31/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences"
+            }
+          ]
+        },
+        {
+          "headline": "City of San Diego Activates Inclement Weather Shelters as Atmospheric River Threatens Flooding",
+          "summary": "The City of San Diego activated its Inclement Weather Shelter Program as an atmospheric river storm brought heavy rainfall across the region. Officials warned residents in low-lying and flood-vulnerable communities, including Southcrest in Southeast San Diego, to prepare for severe stormwater accumulation and possible evacuations. The city expanded shelter capacity to assist unsheltered residents while municipal crews monitored flood control infrastructure.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "KPBS News",
+              "title": "Southcrest residents brace for heavy rains",
+              "url": "https://www.kpbs.org/news/environment/2026/12/31/southcrest-residents-brace-for-heavy-rains"
+            },
+            {
+              "source": "Times of San Diego",
+              "title": "San Diego abre refugios ante las tormentas invernales que se intensifican en todo el condado",
+              "url": "https://timesofsandiego.com/espanol/2026/12/31/tormenta-san-diego-refugios-areas-riesgo/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech_ai",
+      "title": "Tech & AI",
+      "max_stories": 4,
+      "stories": [
+        {
+          "headline": "Federal Aviation Administration Secures Option for 10 Percent Equity Stake in AI Firm",
+          "summary": "The Federal Aviation Administration finalized a commercial agreement with AI firm Air Space Intelligence to deploy machine learning software for air traffic management. Under the terms of the infrastructure modernization deal, the federal agency secured an option to acquire up to a 10 percent equity stake in the startup. The partnership aims to deploy AI tools to reduce civilian flight delays and optimize national airspace efficiency.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CNBC Top News",
+              "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+              "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+            },
+            {
+              "source": "TechCrunch",
+              "title": "The government squeezes in one more startup stake before 2027",
+              "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+            }
+          ]
+        },
+        {
+          "headline": "SpaceX Super Intelligence Releases Grok 5 Model",
+          "summary": "SpaceX Super Intelligence announced the release of its flagship artificial intelligence model, Grok 5. According to internal evaluation data published by the organization, the model exceeds existing public systems across proprietary SpaceX and Tesla engineering benchmark suites. The release marks the laboratory's primary frontier model deployment following its formal corporate restructuring.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "HN Frontpage 200+",
+              "title": "Grok 5",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "source": "Simon Willison's Weblog",
+              "title": "Grok 5 and River-1-Base",
+              "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+            }
+          ]
+        },
+        {
+          "headline": "River AI Publishes 2.66-Trillion Parameter Open-Weight Model",
+          "summary": "Artificial intelligence development firm River AI launched River-1-Base, an open-weight foundation model containing 2.66 trillion parameters. The release provides researchers and developers with accessible model weights at a scale previously restricted to proprietary closed laboratories. The public checkpoint represents one of the largest open-parameter architectures released to date.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "HN Frontpage 200+",
+              "title": "River-1-Base: 2.66T-parameter open-weight model",
+              "url": "https://river.ai/river-1-base"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "title": "Sports — Football & Cricket",
+      "max_stories": 3,
+      "stories": [
+        {
+          "headline": "Real Madrid Agrees Deal to Sign Manchester United Forward JJ Gabriel",
+          "summary": "Real Madrid completed an agreement to sign 16-year-old forward JJ Gabriel from Manchester United on a three-year contract. Manchester United secured a financial compensation package exceeding the standard FIFA-mandated £300,000 baseline along with a future sell-on clause, after Gabriel decided to depart the English academy. The teenage forward is anticipated to begin his tenure with Real Madrid's reserve squad.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+              "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
+            },
+            {
+              "source": "BBC Sport Football",
+              "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "The Guardian Football",
+              "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+              "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
+            }
+          ]
+        },
+        {
+          "headline": "South Africa Defeats India to Clinch Women's International Cricket Series",
+          "summary": "South Africa's women's cricket team secured a series victory against India following a disciplined bowling and batting performance in the deciding match. South Africa restricted the Indian side to 134 runs in the first innings before chasing down the total. A decisive 96-run partnership between Laura Wolvaardt and Suné Luus anchored South Africa's run chase to seal the contest.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "ESPNcricinfo News",
+              "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+              "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_log": [
+    {
+      "section": "US National",
+      "candidate": "Planning commission approves Trump D.C. golf course plan",
+      "concrete_event": "The National Capital Planning Commission approved a proposal to convert a D.C. park into a golf course in a 7-4 vote, though the project remains blocked by a federal court.",
+      "score": 5,
+      "reason": "Project remains enjoined by a federal court and does not carry national economic or statutory significance."
+    },
+    {
+      "section": "US National",
+      "candidate": "Invocation of 1950s Communist Control Act",
+      "concrete_event": "NONE",
+      "score": 5,
+      "reason": "Executive directive to identify potential prosecutorial targets is preliminary enforcement talk rather than an enacted statute or court ruling."
+    },
+    {
+      "section": "US National",
+      "candidate": "DOJ espionage inquiry into former law firm attorney",
+      "concrete_event": "The Department of Justice opened an investigation into a former law firm attorney for alleged espionage on behalf of China.",
+      "score": 5,
+      "reason": "An ongoing investigation without formal indictments or judicial resolution falls below the national threshold."
+    },
+    {
+      "section": "US National",
+      "candidate": "Kalshi held in contempt over Washington gambling laws",
+      "concrete_event": "A court held prediction market Kalshi in contempt for violating an injunction enforcing state gambling laws in Washington.",
+      "score": 6,
+      "reason": "State-level contempt ruling on prediction markets does not meet the 7/10 national significance threshold."
+    },
+    {
+      "section": "World",
+      "candidate": "Cuban activist Manuel Cuesta Morua placed under house arrest",
+      "concrete_event": "Cuban authorities released political activist Manuel Cuesta Morúa from detention and placed him under house arrest with a fine.",
+      "score": 5,
+      "reason": "Individual detention and house arrest does not meet the global geopolitical threshold and exceeds section cap."
+    },
+    {
+      "section": "World",
+      "candidate": "Arrest in fatal shooting of child in Hungary",
+      "concrete_event": "Hungarian police arrested a 56-year-old man in connection with the fatal shooting of a nine-year-old girl.",
+      "score": 4,
+      "reason": "Foreign isolated crime story explicitly barred by the Editorial Constitution."
+    },
+    {
+      "section": "World",
+      "candidate": "Al Jazeera cameraman killed in Sudan strike",
+      "concrete_event": "An Al Jazeera cameraman was killed in a drone strike on a hotel in Gedaref, Sudan.",
+      "score": 5,
+      "reason": "Individual casualty incident falls below the threshold for broader conflict milestones."
+    },
+    {
+      "section": "World",
+      "candidate": "Chemist Warehouse data breach and website shutdown",
+      "concrete_event": "Retailer Chemist Warehouse took its website offline after a breach accessed data for roughly 4,300 customers in Australia and New Zealand.",
+      "score": 4,
+      "reason": "Minor commercial data breach does not meet global economic or geopolitical threshold."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Singapore Counselling Centre platform breach",
+      "concrete_event": "The Singapore Counselling Centre reported a data breach and ransom demand affecting its Mindlistic mental health platform.",
+      "score": 5,
+      "reason": "Single non-profit organization breach below the bar for national policy or critical infrastructure."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Plaud customer audio and transcript breach",
+      "concrete_event": "Plaud confirmed an unauthorized party accessed audio recordings, transcripts, and AI summaries for a subset of users.",
+      "score": 5,
+      "reason": "Company-level product data breach below the national significance bar."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "State Auditor DiZoglio vows lawsuit over public records changes",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Threatening a hypothetical lawsuit on pending legislation is political talk, not a binding ruling or enacted policy."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Harvard Medical School roof fire in Longwood",
+      "concrete_event": "Firefighters responded to and extinguished a two-alarm roof fire at Harvard Medical School's reproductive biology laboratory building.",
+      "score": 5,
+      "reason": "Localized structural fire without severe injuries or broad regional disruption falls under local blotter."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Massachusetts ballots to remove candidate street addresses",
+      "concrete_event": "Massachusetts election ballots will omit candidates' street addresses beginning in 2027.",
+      "score": 6,
+      "reason": "Minor administrative ballot format update below the 7/10 regional threshold."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "California limits minor supplement sales",
+      "concrete_event": "A state law restricting retail sales of muscle-building and weight-loss supplements to individuals under 18 took effect.",
+      "score": 6,
+      "reason": "Statewide retail statute lacks specific San Diego regional focus and scores below top regional civic developments."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "San Diego restores free parking at Balboa Park",
+      "concrete_event": "The City of San Diego reversed its paid parking policy and reinstated free parking at Balboa Park for 2027.",
+      "score": 6,
+      "reason": "Local municipal parking adjustment falls below the 7/10 regional threshold and section cap."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "Sinkhole closes section of La Jolla Coast Walk Trail",
+      "concrete_event": "City officials closed the eastern section of the Coast Walk Trail leading to La Jolla Cove following a sinkhole and retaining wall failure.",
+      "score": 4,
+      "reason": "Hyper-local park trail closure below the regional threshold."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Codex Desktop reported sending Git diffs with analytics disabled",
+      "concrete_event": "A GitHub repository bug report disclosed that OpenAI's Codex Desktop sends Git diffs to servers despite analytics being disabled.",
+      "score": 6,
+      "reason": "Single software issue report on GitHub without formal regulatory action or an official patch advisory."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Anthropic Opus 5.5 reported enforcing license restrictions",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Anecdotal user forum post reporting model behavior without an official release, benchmark, or company confirmation."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "BT to make calls free at 10,000 UK payphones",
+      "concrete_event": "BT eliminated call charges at 90 percent of its 10,000 UK payphones, with all units becoming free in early 2027.",
+      "score": 6,
+      "reason": "Legacy telecom pricing change falls outside the core focus on frontier tech and AI developments."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Daniel Farke extends Leeds United contract to 2029",
+      "concrete_event": "Leeds United manager Daniel Farke signed a contract extension keeping him at the club until 2029.",
+      "score": 5,
+      "reason": "Routine managerial contract extension for mid-tier club outside primary Manchester United or marquee European tie tracking."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Arsenal's Max Dowman signs first professional contract",
+      "concrete_event": "Arsenal forward Max Dowman signed his first professional contract committing to the club through June 2029.",
+      "score": 5,
+      "reason": "Routine academy professional contract signing below marquee Premier League match or trophy threshold."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Aston Villa appeals Tyrone Mings red card",
+      "concrete_event": "Aston Villa appealed defender Tyrone Mings' red card from their match against Liverpool to the Football Association.",
+      "score": 4,
+      "reason": "Disciplinary appeal over referee decision; violates editorial guideline against referee and VAR dispute coverage."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Direct qualification confirmed for 2028 Olympic field hockey",
+      "concrete_event": "Five nations secured direct qualification places for the 2028 Olympic men's field hockey tournament.",
+      "score": 3,
+      "reason": "Field hockey is outside the constitutional scope of Sports, which strictly covers Football and Cricket."
+    }
+  ],
+  "weather": [
+    {
+      "key": "boston",
+      "name": "Boston",
+      "subtitle": "MetroWest · MA",
+      "day_label": "Today",
+      "date": "2027-01-01",
+      "unit": "°F",
+      "high": 38,
+      "low": 23,
+      "icon": "cloud",
+      "summary": "Mostly cloudy and dry today, high near 38°F and low of 23°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 24,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "8a",
+          "temp": 23,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "10a",
+          "temp": 31,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "12p",
+          "temp": 36,
+          "icon": "partly_cloudy",
+          "condition": "Partly cloudy",
+          "precip_prob": 0
+        },
+        {
+          "label": "2p",
+          "temp": 38,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "4p",
+          "temp": 37,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "6p",
+          "temp": 34,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        },
+        {
+          "label": "8p",
+          "temp": 32,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 2
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "name": "San Diego",
+      "subtitle": "California",
+      "day_label": "Today",
+      "date": "2027-01-01",
+      "unit": "°F",
+      "high": 63,
+      "low": 53,
+      "icon": "rain",
+      "summary": "Rain likely on and off through the day today, high near 63°F and low of 53°F, breezy (25 mph).",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 60,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 51
+        },
+        {
+          "label": "8a",
+          "temp": 60,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 82
+        },
+        {
+          "label": "10a",
+          "temp": 60,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 77
+        },
+        {
+          "label": "12p",
+          "temp": 62,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 68
+        },
+        {
+          "label": "2p",
+          "temp": 56,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 97
+        },
+        {
+          "label": "4p",
+          "temp": 57,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 98
+        },
+        {
+          "label": "6p",
+          "temp": 56,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 96
+        },
+        {
+          "label": "8p",
+          "temp": 54,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 90
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "name": "Singapore",
+      "subtitle": "SGT",
+      "day_label": "Sat",
+      "date": "2027-01-02",
+      "unit": "°C",
+      "high": 31,
+      "low": 24,
+      "icon": "storm",
+      "summary": "Thunderstorms possible in the afternoon on Saturday, high near 31°C and low of 24°C.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 24,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 22
+        },
+        {
+          "label": "8a",
+          "temp": 25,
+          "icon": "partly_cloudy",
+          "condition": "Partly cloudy",
+          "precip_prob": 16
+        },
+        {
+          "label": "10a",
+          "temp": 28,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 22
+        },
+        {
+          "label": "12p",
+          "temp": 30,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 39
+        },
+        {
+          "label": "2p",
+          "temp": 30,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 63
+        },
+        {
+          "label": "4p",
+          "temp": 28,
+          "icon": "storm",
+          "condition": "Thunderstorms",
+          "precip_prob": 77
+        },
+        {
+          "label": "6p",
+          "temp": 26,
+          "icon": "rain",
+          "condition": "Rain",
+          "precip_prob": 74
+        },
+        {
+          "label": "8p",
+          "temp": 26,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 53
+        }
+      ]
+    }
+  ]
+}
