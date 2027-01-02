@@ -1,0 +1,626 @@
+{
+  "date": "2027-01-02",
+  "mode": "daily",
+  "generated_at": "2027-01-02T06:00:28.015806-05:00",
+  "models": {
+    "stage1": "gemini-3.5-flash",
+    "stage2": "gemini-3.8-flash"
+  },
+  "editor_note": "Renewed military hostilities in the Middle East and severe California storm damage lead today's edition, alongside new statutory requirements for frontier artificial intelligence developers taking effect.",
+  "stats": {
+    "raw_articles_scanned": 263,
+    "stage1_clusters": 34,
+    "published_stories": 11,
+    "read_minutes": 5
+  },
+  "sections": [
+    {
+      "key": "us_national",
+      "title": "US National",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "United States and Israel Resume Air and Missile Strikes Across Iran",
+          "summary": "The United States and Israel launched a series of joint aerial, missile, and drone strikes across Iran on Friday, ending a months-long operational lull in the 10-month-old conflict. The U.S. military deployed a GBU-43 Massive Ordnance Air Blast bomb, reported as its most powerful non-nuclear weapon, while Iranian state media confirmed explosions in central Tehran and Mashhad. President Donald Trump announced that the operations were aimed at Iranian military capabilities and warned against any retaliatory attacks on regional energy infrastructure.",
+          "significance_score": 9,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "What we know about US and Israel's latest strikes on Iran",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "CNBC Top News",
+              "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+              "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+            },
+            {
+              "source": "PBS NewsHour Headlines",
+              "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+              "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge"
+            }
+          ]
+        },
+        {
+          "headline": "United States Imposes 35% Tariff on Canadian Autos and Enacts 2042 Chinese Car Ban",
+          "summary": "President Donald Trump raised U.S. tariffs on Canadian automobiles and auto parts to 35%, describing the increase as a countermeasure against Canadian levies on the American automotive sector. Separately, a new federal law officially took effect barring domestic sales of Chinese-manufactured vehicles in the United States until 2042. The coordinated trade measures heighten economic tensions with traditional trade partners, prompting officials in Beijing to announce planned retaliatory actions.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CBS News US",
+              "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+              "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+            }
+          ]
+        },
+        {
+          "headline": "Severe California Storms Trigger Flooding, Blizzards, and Historic Rose Bowl Postponement",
+          "summary": "A destructive Pacific winter storm system struck California on New Year's Day, delivering rain at rates of 1 to 2 inches per hour across coastal regions and feet of snow to mountain ranges. The severe conditions triggered widespread mudslides, urban street flooding, and localized tornado threats across Southern California. In response to safety hazards and flooded facilities, organizers postponed the Rose Bowl Game from Friday to Saturday, representing the first postponement in the event's century-long history.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC US & Canada",
+              "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "CBS News US",
+              "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+              "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/"
+            },
+            {
+              "source": "NPR National",
+              "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World",
+      "max_stories": 5,
+      "stories": [
+        {
+          "headline": "US-Israeli Strikes on Iran Spark Regional Retaliatory Strikes and Flight Disruptions",
+          "summary": "Renewed joint U.S. and Israeli air operations struck strategic targets across Iran, including residential districts, government infrastructure, and an island in the Strait of Hormuz targeted by a non-nuclear Massive Ordnance Air Blast weapon. Iranian state media confirmed the death of top conservative political figure Saeed Jalili, alongside casualties that included at least three children. In response, Iran's Revolutionary Guard launched retaliatory missile and drone attacks against U.S. military bases and radar facilities across four Gulf states, triggering air defense alerts in Israel, Jordan, and Kuwait, and prompting international airlines to cancel or reroute regional flights.",
+          "significance_score": 10,
+          "sources": [
+            {
+              "source": "Al Jazeera All",
+              "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+              "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss"
+            },
+            {
+              "source": "BBC World",
+              "title": "Why have the US and Israel launched fresh strikes on Iran?",
+              "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "headline": "Avalanches in Kashmir's Gurez Valley Kill at Least 72 People",
+          "summary": "Massive avalanches triggered by heavy snowfall struck the remote Gurez valley in Indian-administered Kashmir, burying several mountain settlements including the village of Gund Gul Sheikh. Local authorities and police confirmed that at least 72 people have died, with at least 10 individuals still unaccounted for beneath deep snow. Emergency rescue operations have been severely impeded by freezing temperatures, blocked transport routes, and knocked-out regional telecommunications networks.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "BBC World",
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "NPR World",
+              "title": "Avalanches kill dozens in the Indian Himalayas",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+            },
+            {
+              "source": "The Guardian World",
+              "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+              "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+            }
+          ]
+        },
+        {
+          "headline": "DR Congo Government and Eastern Rebel Groups Enact One-Month Ebola Ceasefire",
+          "summary": "The government of the Democratic Republic of the Congo and armed rebel factions operating in the nation's eastern provinces agreed to a one-month humanitarian ceasefire. The pause in fighting was brokered to grant international health agencies and emergency responders unimpeded access to contain an active outbreak of the Ebola virus. Conflict in the region had previously blocked medical teams from isolating cases and distributing vaccines across affected communities.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "The Guardian World",
+              "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "title": "Singapore",
+      "max_stories": 3,
+      "stories": []
+    },
+    {
+      "key": "boston",
+      "title": "Boston & MetroWest",
+      "max_stories": 3,
+      "stories": []
+    },
+    {
+      "key": "san_diego",
+      "title": "San Diego",
+      "max_stories": 2,
+      "stories": [
+        {
+          "headline": "Winter Storm Deluges San Diego County With Flash Floods and Evacuation Warnings",
+          "summary": "A potent winter storm battered San Diego County on New Year's Day, dropping roughly 2.5 inches of rain in some areas within a 12-hour span and pushing localized storm totals toward 7 inches in North County. The intense precipitation triggered widespread street flooding, knocked out electrical service to communities, and prompted emergency personnel to conduct water rescues. Municipal authorities issued localized evacuation warnings as water levels threatened residences in flood-prone valleys.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "KPBS News",
+              "title": "Winter storm hits its peak as outages, rescues reported in San Diego County",
+              "url": "https://www.kpbs.org/news/public-safety/2027/01/01/severe-thunderstorm-warning-issued-for-san-diego-county"
+            },
+            {
+              "source": "Times of San Diego",
+              "title": "Worst of winter storm hits San Diego, with residents facing flooding, evacuation warnings, power outages",
+              "url": "https://timesofsandiego.com/community/2027/01/01/winter-storm-san-diego-friday-rainfall-flooding/"
+            }
+          ]
+        },
+        {
+          "headline": "New Slate of California Laws Takes Effect Regulating AI, Health, and Public Safety",
+          "summary": "Hundreds of state statutes officially entered into legal force across California on January 1 following their passage and signing by Governor Gavin Newsom. The newly active measures establish state-level oversight across artificial intelligence technology, introduce patient protections in healthcare administration, and revise environmental and public safety standards. The regulatory package alters statutory compliance mandates for private employers, public sector institutions, and technology developers operating statewide.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "Times of San Diego",
+              "title": "These new California laws take effect Jan. 1",
+              "url": "https://timesofsandiego.com/politics/2027/01/01/new-california-laws-jan-1/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech_ai",
+      "title": "Tech & AI",
+      "max_stories": 4,
+      "stories": [
+        {
+          "headline": "New York RAISE Act Takes Effect, Imposing 72-Hour Safety Reporting on Major AI Labs",
+          "summary": "New York's RAISE Act formally took effect on January 1, imposing binding state-level oversight on six major artificial intelligence developers, including OpenAI, Anthropic, Google, and Meta. Under the provisions of the statute, which was originally enacted in 2025, regulated frontier model developers are legally required to report critical security and safety incidents to state regulators within 72 hours. The legislation establishes one of the earliest operational reporting mandates for frontier artificial intelligence in the United States.",
+          "significance_score": 8,
+          "sources": [
+            {
+              "source": "CNA Business",
+              "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+              "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+            },
+            {
+              "source": "CNBC Top News",
+              "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+              "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+            },
+            {
+              "source": "The Verge",
+              "title": "Meet the new tech laws of 2027",
+              "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+            }
+          ]
+        },
+        {
+          "headline": "AI Recorder Maker Plaud Confirms Breach Exposing Customer Audio and Transcripts",
+          "summary": "Standalone AI voice recording hardware manufacturer Plaud announced that an unauthorized actor gained access to its internal systems and retrieved customer data. The company confirmed that compromised files included full voice recordings, transcriptions, and automated AI summaries for an affected subset of its user base. The disclosure highlights security vulnerabilities surrounding cloud-synchronized hardware designed for continuous audio logging and corporate note-taking.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "CNA Singapore",
+              "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
+              "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+            },
+            {
+              "source": "The Verge",
+              "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic Acknowledges Unintentional Two-Year Leak of Claude User Data to Vendor",
+          "summary": "Artificial intelligence developer Anthropic acknowledged that it unintentionally transmitted Claude user chat titles and geographic location data to fraud prevention platform Sift for more than two years. In a public disclosure, Anthropic stated that Sift did not require the data for its operational services and confirmed that the information should never have been forwarded. The admission comes after technical discrepancies in Anthropic's data telemetry handling were first reported by Axios and Business Insider.",
+          "significance_score": 7,
+          "sources": [
+            {
+              "source": "The Verge",
+              "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "title": "Sports — Football & Cricket",
+      "max_stories": 3,
+      "stories": []
+    }
+  ],
+  "editorial_log": [
+    {
+      "section": "US National",
+      "candidate": "President Trump Signs Legislation to Address Repair Backlog at National Parks",
+      "concrete_event": "President Trump signed legislation funding repairs for approximately 1,500 infrastructure projects across national parks and forests.",
+      "score": 5,
+      "reason": "Routine public lands maintenance funding bill falling below the 7/10 national policy threshold."
+    },
+    {
+      "section": "US National",
+      "candidate": "National Capital Planning Commission Approves Washington Construction Proposals",
+      "concrete_event": "A federal planning commission approved several construction proposals related to the redesign of Washington, D.C.",
+      "score": 5,
+      "reason": "Regional administrative planning approvals lacking broader macroeconomic or statutory impact."
+    },
+    {
+      "section": "US National",
+      "candidate": "US Intelligence Releases Assessment on Cuban Drone Capabilities",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Congressional intelligence briefing without an imminent threat finding or concrete policy change."
+    },
+    {
+      "section": "World",
+      "candidate": "Colombian Military Strike Kills 31 Members of Drug Trafficking Group",
+      "concrete_event": "A Colombian military operation in La Guajira department killed 31 members of a drug trafficking organization.",
+      "score": 6,
+      "reason": "Domestic anti-narcotics tactical strike below the threshold for major interstate or geopolitical developments."
+    },
+    {
+      "section": "World",
+      "candidate": "Ukraine Reports Six Dead Following Russian Ceasefire Violations",
+      "concrete_event": "Russian forces conducted frontline attacks during a temporary New Year ceasefire, killing six people in Ukraine.",
+      "score": 6,
+      "reason": "Tactical skirmishes and incremental frontline casualties in an ongoing conflict."
+    },
+    {
+      "section": "World",
+      "candidate": "Extreme Heatwave Hits Western Australia as Perth Exceeds 44C",
+      "concrete_event": "Perth recorded summer temperatures surpassing 44 degrees Celsius amid widespread heatwave alerts.",
+      "score": 5,
+      "reason": "Seasonal regional temperature record without major infrastructure collapse or mass casualties."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Singapore MFA Issues Middle East Travel Advisory Amid Regional Escalation",
+      "concrete_event": "The Ministry of Foreign Affairs issued an official advisory urging Singaporeans to defer travel to the Middle East and consider leaving the region.",
+      "score": 6,
+      "reason": "Standard diplomatic travel advisory; does not alter domestic policy, economic frameworks, or national infrastructure."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "LTA Completes Tunnelling Under Central Catchment Nature Reserve for Cross Island Line",
+      "concrete_event": "NONE",
+      "score": 5,
+      "reason": "Feature article detailing ongoing engineering work without an actual station opening, rail line launch, or policy decision."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "China Releases 19 Singaporeans Detained in Pyramid Scheme Investigation",
+      "concrete_event": "Chinese authorities released 19 of 52 Singaporean citizens detained under an ongoing pyramid scheme inquiry.",
+      "score": 5,
+      "reason": "Foreign consular and judicial matter involving private individuals, below the 7/10 bar for domestic governance."
+    },
+    {
+      "section": "Singapore",
+      "candidate": "Singapore Counselling Centre Reports Mindlistic Data Breach and Ransom Demand",
+      "concrete_event": "The Singapore Counselling Centre identified a security breach and a $50,000 ransom demand on its Mindlistic platform.",
+      "score": 4,
+      "reason": "Localized clinic platform breach with core systems unaffected; below the threshold for major national cybersecurity incidents."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "MIT Internal Report Cites AI Impact on Student Social Interactions",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Internal academic study recommending campus social adjustments without formal administrative mandates or regional impact."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Survey Shows Participation Growth in Massachusetts High School Volleyball and Wrestling",
+      "concrete_event": "NONE",
+      "score": 3,
+      "reason": "High school sports participation survey data without statewide policy or civic implications."
+    },
+    {
+      "section": "Boston & MetroWest",
+      "candidate": "Shrewsbury Announces Civic Events for 2027 Tricentennial Celebration",
+      "concrete_event": "NONE",
+      "score": 2,
+      "reason": "Routine municipal event schedule for an upcoming local anniversary."
+    },
+    {
+      "section": "San Diego",
+      "candidate": "San Diego MTS Economic Report Highlights Nearly $1 Billion Regional Contribution",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Public relations report from a local agency without concrete fare, route, or infrastructure decisions."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "China Introduces Draft Legislation Granting Powers to Shut Down High-Risk AI Models",
+      "concrete_event": "Chinese regulators published a draft 81-article law proposing powers to shut down AI systems that escape control.",
+      "score": 6,
+      "reason": "Draft regulatory proposal rather than enacted or legally binding statute."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Whole Earth Catalog Founder Stewart Brand Dies",
+      "concrete_event": "Writer and Whole Earth Catalog creator Stewart Brand died at age 88.",
+      "score": 6,
+      "reason": "Obituary falling below the 7/10 bar for concrete industry regulation, security, or product breakthroughs."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Google Increases Pricing for Pixel 11 Smartphone Series",
+      "concrete_event": "Google raised retail prices across its Pixel 11 smartphone lineup by up to $350 on select models.",
+      "score": 5,
+      "reason": "Routine consumer product pricing adjustment."
+    },
+    {
+      "section": "Tech & AI",
+      "candidate": "Travis CI Announces Service Discontinuation by July 2027",
+      "concrete_event": "Travis CI notified customers that it will discontinue its online CI/CD platform by July 2027.",
+      "score": 5,
+      "reason": "Extended sunset announcement for a legacy developer tool with six months remaining before closure."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Leeds United Defeat Everton to Reach Premier League Top Four",
+      "concrete_event": "Leeds United defeated Everton 2-0 to advance into fourth place in the Premier League table.",
+      "score": 6,
+      "reason": "Standard league match not involving Manchester United or qualifying as a title-deciding marquee clash."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Brazilian Striker Arthur Sales Dies at 24 Following Training Head Injury",
+      "concrete_event": "Mamelodi Sundowns forward Arthur Sales died following a head injury sustained during team training.",
+      "score": 6,
+      "reason": "Tragic occurrence outside the specific tracked marquee clubs and tournaments defined in the Constitution."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Saim Ayub Scores Record 264* in Pakistan List A Cricket Match",
+      "concrete_event": "Saim Ayub scored 264 not out for Hyderabad Kingsmen Academy, setting a Pakistan List A record.",
+      "score": 5,
+      "reason": "Domestic List A fixture; constitution restricts cricket coverage to major international matches and the IPL."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Rohit Sharma Set for 300th ODI in India Tour Against Zimbabwe",
+      "concrete_event": "NONE",
+      "score": 4,
+      "reason": "Preview of an upcoming bilateral match without a completed game result."
+    },
+    {
+      "section": "Sports — Football & Cricket",
+      "candidate": "Middlesbrough Defeat Preston 7-1 to Strengthen Championship Lead",
+      "concrete_event": "Middlesbrough defeated Preston 7-1 in the EFL Championship.",
+      "score": 5,
+      "reason": "Second-tier domestic league result outside the Constitution's football mandate."
+    }
+  ],
+  "weather": [
+    {
+      "key": "boston",
+      "name": "Boston",
+      "subtitle": "MetroWest · MA",
+      "day_label": "Today",
+      "date": "2027-01-02",
+      "unit": "°F",
+      "high": 35,
+      "low": 25,
+      "icon": "cloud",
+      "summary": "Mostly cloudy and dry today, high near 35°F and low of 25°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 25,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 1
+        },
+        {
+          "label": "8a",
+          "temp": 26,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 4
+        },
+        {
+          "label": "10a",
+          "temp": 30,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 7
+        },
+        {
+          "label": "12p",
+          "temp": 34,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 6
+        },
+        {
+          "label": "2p",
+          "temp": 35,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 2
+        },
+        {
+          "label": "4p",
+          "temp": 32,
+          "icon": "partly_cloudy",
+          "condition": "Partly cloudy",
+          "precip_prob": 2
+        },
+        {
+          "label": "6p",
+          "temp": 31,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 1
+        },
+        {
+          "label": "8p",
+          "temp": 31,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 1
+        }
+      ]
+    },
+    {
+      "key": "san_diego",
+      "name": "San Diego",
+      "subtitle": "California",
+      "day_label": "Today",
+      "date": "2027-01-02",
+      "unit": "°F",
+      "high": 61,
+      "low": 52,
+      "icon": "rain",
+      "summary": "Mostly cloudy and dry today, high near 61°F and low of 52°F.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 56,
+          "icon": "partly_cloudy",
+          "condition": "Partly cloudy",
+          "precip_prob": 38
+        },
+        {
+          "label": "8a",
+          "temp": 56,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 27
+        },
+        {
+          "label": "10a",
+          "temp": 58,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 24
+        },
+        {
+          "label": "12p",
+          "temp": 60,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 9
+        },
+        {
+          "label": "2p",
+          "temp": 60,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "4p",
+          "temp": 57,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        },
+        {
+          "label": "6p",
+          "temp": 54,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 0
+        },
+        {
+          "label": "8p",
+          "temp": 53,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 0
+        }
+      ]
+    },
+    {
+      "key": "singapore",
+      "name": "Singapore",
+      "subtitle": "SGT",
+      "day_label": "Sun",
+      "date": "2027-01-03",
+      "unit": "°C",
+      "high": 32,
+      "low": 24,
+      "icon": "rain",
+      "summary": "Rain likely on and off through the day on Sunday, high near 32°C and low of 24°C.",
+      "hourly": [
+        {
+          "label": "6a",
+          "temp": 24,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 14
+        },
+        {
+          "label": "8a",
+          "temp": 24,
+          "icon": "sun",
+          "condition": "Clear",
+          "precip_prob": 10
+        },
+        {
+          "label": "10a",
+          "temp": 28,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 9
+        },
+        {
+          "label": "12p",
+          "temp": 30,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 28
+        },
+        {
+          "label": "2p",
+          "temp": 31,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 61
+        },
+        {
+          "label": "4p",
+          "temp": 31,
+          "icon": "rain",
+          "condition": "Drizzle",
+          "precip_prob": 71
+        },
+        {
+          "label": "6p",
+          "temp": 30,
+          "icon": "partly_cloudy",
+          "condition": "Partly cloudy",
+          "precip_prob": 61
+        },
+        {
+          "label": "8p",
+          "temp": 27,
+          "icon": "cloud",
+          "condition": "Overcast",
+          "precip_prob": 37
+        }
+      ]
+    }
+  ]
+}
